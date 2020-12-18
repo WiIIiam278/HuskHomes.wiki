@@ -35,6 +35,7 @@ Node | Details
 Using the following permission nodes...
 * `huskhomes.free_sethomes.<number>`
 * `huskhomes.max_sethomes.<number>`
+
 ...it is possible to control per group/user how many sethomes they can make, and for servers using HuskHomes' economy features, how many home slots they get for free when joining.
 
 ## Restricting Sethome in GriefPrevention claims
