@@ -5,7 +5,7 @@ If enabled, HuskHomes will add markers to your Dynmap showing the location of pu
 This can be a very nice feature as it allow your players to see where stuff is on your world and allow them to plan their next journey.
 
 ## Enabling Dynmap integration
-> ⚠️ **Warning:** Ensure you have installed the [latest version of Dynmap](https://www.spigotmc.org/resources/dynmap.274/)!
+> :warning: **Warning:** Ensure you have installed the [latest version of Dynmap](https://www.spigotmc.org/resources/dynmap.274/)!
 1. Navigate to `plugins/HuskHomes/config.yml`
 2. Scroll down to near the bottom of the config and change `enabled:` under `dynmap_integration:` to `true`.
 3. Restart the server
