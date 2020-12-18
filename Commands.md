@@ -1,0 +1,42 @@
+# HuskHomes Commands
+HuskHomes has a large amount of commands. See below for a table detailing all of them, and at the bottom of the page a list of useful command aliases.
+
+## Commands Table
+Command | Usage | Description | Permission
+------------ | ------------ | ------------- | -------------
+/home | `/home <name>` | Return to a home | `huskhomes.home`
+/sethome | `/sethome <name>` | Set a new home | `huskhomes.sethome`
+/delhome | `/delhome <name>` | Delete a home | `huskhomes.delhome`
+/edithome | `/edithome <home> rename <text>`<br/>`/edithome <home> description <text>`<br/>`/edithome location`<br/>`/edithome <public/private>`| Edit home name/description, update location, toggle privacy|  `huskhomes.edithome`<br >`huskhomes.edithome.public` (to allow making a public home)
+/warp| `/warp <name>` | Teleport to a warp | `huskhomes.warp`
+/setwarp | `/setwarp <name>` | Set a new warp | `huskhomes.setwarp`
+/delwarp | `/delwarp <name>` | Delete a warp | `huskhomes.delwarp`
+/editwarp | `/editwarp <warp> rename <text>`<br/>`/editwarp <warp> description <text>`<br/>`/editwarp location`| Edit warp name/description & update location|  `huskhomes.editwarp`
+/publichome | `/publichome <owner_name.home_name>` | Teleport to a public home | `huskhomes.publichome`
+/homelist | `/homelist [page no.]` | List your homes | `huskhomes.home`
+/publichomelist | `/publichomelist [page no.]` | List all public homes | `huskhomes.publichome`
+/back | `/back` | Return to your previous position | `huskhomes.back`<br >`huskhomes.back.death` (to allow /back from where you died)
+/tp | `/tp <player>`<br/>`/tp <x> <y> <z> [world] [server]` | Teleport to a player or a location | `huskhomes.tp`
+/tphere | `/tphere <player>` |Teleport another player to you | `huskhomes.tp`
+/tpa | `/tpa <player>` | Request teleport another player | `huskhomes.tprequest`
+/tpahere | `/tpahere <player>` |Request teleport another player to you | `huskhomes.tprequest`
+/tpaccept | `/tpaccept` | Accept a teleport request | `huskhomes.tprequest`
+/tpdeny | `/tpdeny` | Deny a teleport request | `huskhomes.tprequest`
+/spawn | `/spawn` | Teleport to spawn | `huskhomes.spawn`
+/setspawn | `/setspawn` | Update the location of spawn | `huskhomes.spawn.set`
+/rtp | `/rtp` | Randomly teleport to the wild | `huskhomes.rtp`
+/huskhomes | `/huskhomes <about/update/reload>` | View plugin info, check for updates, reload config | `huskhomes.about`<br >`huskhomes.version_checker`<br >`huskhomes.reload`
+
+## Aliases
+> ⚠️ Tip: You can create your own custom aliases in the Commands.yml file provided by Spigot!
+* `/homelist`: /homes, /listhomes
+* `/warplist`: /listwarps
+* `/publichomelist`: /phomes, /phomelist, /listphomes, /listpublichomes
+* `/publichome`: /phome
+* `/tp`: /tpo
+* `/tphere` /tpohere
+* `/tpa`: /tprequest, /tpask
+* `/tpahere`: /tphererequest, /tpaskhere
+* `/tpaccept`: /tpyes
+* `/tpdeny`: /tpno
+* `/rtp`: /wild, /randomtp, /randomteleport
