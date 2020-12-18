@@ -28,8 +28,6 @@ Node | Details
 `huskhomes.spawn` | Allows you to use the /spawn command (command must be enabled in config too)
 `huskhomes.spawn.set` | Allows you to set the location of the /spawn command with /setspawn
 `huskhomes.edithome.public` | Allows you to edit a home and then make it public.
-`huskhomes.max_sethomes.<number>` | Controls how many set homes a player can make.
-`huskhomes.free_sethomes.<number>` | (If using economy features) Controls how many set home slots a player gets for free.
 
 ## Controlling Max Sethomes & Free Sethomes via Permissions
 Using the following permission nodes...
