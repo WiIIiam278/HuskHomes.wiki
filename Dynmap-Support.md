@@ -47,13 +47,3 @@ dynmap_integration:
         icon_id: 'sign'
 ```
 [<img src="https://camo.githubusercontent.com/564f8e6e4f240bcb3dd14876b4de0ccf5535fc3117e7160924c46eeb895152bf/687474703a2f2f6d696b657072696d6d2e636f6d2f696d616765732f4d61726b6572732e706e67" width="500" />](https://github.com/webbukkit/dynmap/wiki/Using-markers#marker-icons)
-
-
-## Notes
-Since some plugins like Dynmap-GriefPrevention can be pretty bad on server performance, a couple notes on how that is handled on HuskHomes:
-* The Dynmap markers will update when the server restarts or a public home is created.
-* The Dynmap markers will be removed when they are privatized or deleted, or on a server restart.
-
-This means that editing a home will not update the marker; they will only update when a public home is made, removed or on a server restart. This should mean performance remains stable without having to refresh everything every X minutes.
-
-See also: [Dynmap-API](https://github.com/webbukkit/dynmap/wiki/Dynmap-API)
