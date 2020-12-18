@@ -2,7 +2,7 @@
 HuskHomes supports migration from the EssentialsX plugin through a console command. The migrator will migrate all player set homes, warps and the /spawn position.
 
 ## Guide
-> ⚠️ This guide requires that you have EssentialsX installed with some data present in either the /Essentials/userdata or /Essentials/warps folders (or both)
+> :warning: This guide requires that you have EssentialsX installed with some data present in either the /Essentials/userdata or /Essentials/warps folders (or both)
 1. Install and Setup HuskHomes on your server(s).
 2. Turn off the server.
 3. Delete EssentialsX.jar
