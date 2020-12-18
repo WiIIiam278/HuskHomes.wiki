@@ -8,11 +8,11 @@
 * [Messages.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
 
 ## Migrating
-* [EssentialsX](https://github.com/WiIIiam278/HuskHomesDocs/wiki/EssentialsX-Migration)
+* [EssentialsX](https://github.com/WiIIiam278/HuskHomes2/wiki/EssentialsX-Migration)
 
 ## Using
-* [Commands](https://github.com/WiIIiam278/HuskHomesDocs/wiki/Commands)
+* [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
 
 ## Add-ons
-* [Economy Support](https://github.com/WiIIiam278/HuskHomesDocs/wiki/Economy-Support)
-* [Dynmap Support](https://github.com/WiIIiam278/HuskHomesDocs/wiki/Dynmap-Support)
+* [Economy Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
+* [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
