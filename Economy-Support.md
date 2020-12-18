@@ -39,7 +39,7 @@ By default, players start with a certain number of set home slots. This value ac
 economy_integration:
     free_home_slots: 5
 ```
-This accepts a positive integer that determines how many free set home slots a player gets when they join. After they have set all of their free homes, they will be able to pay for additional set homes (up to the maximum number of homes set by `max_sethomes`). If set to 0, players will get no free home slots.
+This accepts a positive integer that determines how many free set home slots a player gets when they join. After they have set all of their free homes, they will be able to pay for additional set homes (up to the maximum number of homes set by `max_sethomes:` under `general:`). If set to 0, players will get no free home slots.
 
 ***
 
