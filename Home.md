@@ -20,7 +20,9 @@ Welcome to the HuskHomes Wiki, the documentation and help pages for the homes an
 
 ## Using
 * [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
-
-## Add-ons
-* [Economy Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
+* [Economy Integration](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
 * [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
+
+## API
+* [API](https://github.com/WiIIiam278/HuskHomes2/wiki/API)
+* [Events](https://github.com/WiIIiam278/HuskHomes2/wiki/Events)
