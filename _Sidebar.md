@@ -15,6 +15,7 @@
 * [Economy Integration](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
 * [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
 
-## API
+## Developers
 * [API](https://github.com/WiIIiam278/HuskHomes2/wiki/API)
 * [Events](https://github.com/WiIIiam278/HuskHomes2/wiki/Events)
+* [Translate](https://github.com/WiIIiam278/HuskHomes2/wiki/Translating-HuskHomes)
