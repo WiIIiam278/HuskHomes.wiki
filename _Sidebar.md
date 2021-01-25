@@ -5,7 +5,7 @@
 * [Setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Setup)
 * [Config.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Config-File)
 * [Permissions](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions)
-* [Messages.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
+* [Messages File](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
 
 ## Migrating
 * [EssentialsX](https://github.com/WiIIiam278/HuskHomes2/wiki/EssentialsX-Migration)
