@@ -46,7 +46,7 @@ dependencies {
 # Getting the plugin and using the API
 To make use of the HuskHomes API, get the plugin object (making sure HuskHomes is enabled and not null) and use the `HuskHomes.getAPI()` method to fetch the API object. Don't forget to add HuskHomes as a `depend` or `soft-depend` in your `plugin.yml` file.
 
-The [HuskHomes Javadocs](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskHomes2/2.1/javadoc/index.html) provide a full list of methods available. Methods and events inside the `me.william278.huskhomes2.API` provide a number of options for integrating HuskHomes with your plugin.
+The [HuskHomes Javadocs](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskHomes2/latest/javadoc/index.html) provide a full list of methods available. Methods and events inside the `me.william278.huskhomes2.API` provide a number of options for integrating HuskHomes with your plugin.
 
 ## Code example
 ```java
