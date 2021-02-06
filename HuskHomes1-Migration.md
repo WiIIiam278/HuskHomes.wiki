@@ -1,0 +1,10 @@
+**HuskHomes2 will automatically migrate data from HuskHomes1 (versions 1.5.x) on startup**. To upgrade, simply drag and drop the HuskHomes2 jar and delete the old HuskHomes 1 jar and it will migrate all your settings, homes and public homes over to the new format.
+
+As HuskHomes2 uses a different database layout from HuskHomes 1.5.x, it will generate new tables for you on startup:
+```yaml
+player_data: 'huskhomes_player_data'
+locations_data: 'huskhomes_location_data'
+homes_data: 'huskhomes_home_data'
+warps_data: 'huskhomes_warp_data'
+```
+Once HuskHomes has migrated, it will not delete the old tables. However, if you'd like, you can delete them manually by running the appropriate DROP statement.
