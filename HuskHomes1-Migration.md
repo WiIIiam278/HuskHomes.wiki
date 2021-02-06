@@ -8,3 +8,5 @@ homes_data: 'huskhomes_home_data'
 warps_data: 'huskhomes_warp_data'
 ```
 Once HuskHomes has migrated, it will not delete the old tables. However, if you'd like, you can delete them manually by running the appropriate DROP statement.
+
+Additionally, your old configuration and message files will not be deleted. HuskHomes2 will create a new directory inside `/plugins/HuskHomes` called `MigratedData`. You will find `OLD_config.yml` and `OLD_messages.yml` in there, which contain your old data.
