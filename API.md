@@ -1,4 +1,5 @@
-> View the [HuskHomes API Javadocs](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskHomes2/latest/javadoc/index.html)
+> ℹ️ View the [HuskHomes API Javadocs](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskHomes2/latest/javadoc/index.html)
+
 This page outlines how to make use of the API provided by HuskHomes to integrate it and some of its' features in with your plugin.
 
 # Adding to your project
