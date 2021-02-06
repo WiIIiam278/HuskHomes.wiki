@@ -11,7 +11,8 @@ Most of the messages have placeholders that the plugin will automatically popula
 To use an apostrophe or quotation mark in your message, prefix it with an additional one so that the config file doesn't think it's the end of the message. (e.g `'William's'` should be `'William''s'`)
 
 ## MineDown
-> Please see the [MineDown README](https://github.com/Phoenix616/MineDown) for full syntax and formatting options
+> ℹ️ Please see the [MineDown README](https://github.com/Phoenix616/MineDown) for full syntax and formatting options!
+
 HuskHomes is formatted with MineDown. The table below outlines the basic formatting options available for messages, although advanced MineDown syntax options are supported. Note that not all of the customization strings are formatted using MineDown; chat buttons, chat button hover tool-tips & item list dividers are not formatted.
 
  Description   | Syntax             | More Info
