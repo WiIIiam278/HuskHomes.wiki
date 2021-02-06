@@ -22,6 +22,14 @@ general:
 bungee_options:
   enable_bungee_mode: false #Whether or not to enable Bungee mode for cross-server teleportation
   server_id: 'server' #If using Bungee mode, set this to the name of the server (i.e if the server is called "lobby" in the bungee config, set that here too)
+  sounds: #Change the default HuskHomes sounds. See https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html for a list of options.
+    teleportation_complete: 'ENTITY_ENDERMAN_TELEPORT'
+    teleportation_warmup: 'BLOCK_NOTE_BLOCK_BANJO'
+    teleportation_cancelled: 'ENTITY_ITEM_BREAK'
+  lists: #Change the number of homes / warps to list per page on /homelist, /phomelist and /warplist
+    private_homes_per_page: 10
+    public_homes_per_page: 10
+    warps_per_page: 10
 enable_warp_command: true #Whether or not to enable the /warp command
 spawn_command:
   enabled: true #Whether or not to enable the /spawn command
@@ -54,5 +62,5 @@ economy_integration:
     make_home_public: 50 #How much should be charged to make a home public
     random_teleport: 20 #How much should be charged to use /rtp
 handle_vanished_players: true #Whether or not to check if players are vanished
-config_file_version: 1 #An internal value used by the plugin, don't touch it!
+config_file_version: 2 #An internal value used by the plugin, don't touch it!
 ```
