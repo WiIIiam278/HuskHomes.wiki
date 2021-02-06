@@ -11,16 +11,18 @@ Welcome to the HuskHomes Wiki, the documentation and help pages for the homes an
 * [Setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Setup)
 * [Config.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Config-File)
 * [Permissions](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions)
-* [Messages.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
+* [Messages File](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
 
 ## Migrating
 * [EssentialsX](https://github.com/WiIIiam278/HuskHomes2/wiki/EssentialsX-Migration)
+* [HuskHomes 1.5.x](https://github.com/WiIIiam278/HuskHomes2/wiki/HuskHomes1-Migration)
 
 ## Using
 * [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
 * [Economy Integration](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
 * [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
 
-## API
+## Developers
 * [API](https://github.com/WiIIiam278/HuskHomes2/wiki/API)
 * [Events](https://github.com/WiIIiam278/HuskHomes2/wiki/Events)
+* [Translate](https://github.com/WiIIiam278/HuskHomes2/wiki/Translating-HuskHomes)
