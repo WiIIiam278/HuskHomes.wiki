@@ -9,6 +9,7 @@
 
 ## Migrating
 * [EssentialsX](https://github.com/WiIIiam278/HuskHomes2/wiki/EssentialsX-Migration)
+* [HuskHomes 1.5.x](https://github.com/WiIIiam278/HuskHomes2/wiki/HuskHomes1-Migration)
 
 ## Using
 * [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
