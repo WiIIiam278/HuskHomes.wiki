@@ -2,8 +2,12 @@
 HuskHomes allows you to customize the message contents and format through the `messages_xx-xx.yml` file, which can be found in the `/plugins/HuskHomes` folder generated after the plugin has been started once. The messages file is formatted using the [MineDown syntax](https://github.com/Phoenix616/MineDown)
 
 ## Localisation
-HuskHomes currently supports English (en-gb) and Chinese (zh-tw), which you can set in config.yml to populate the file.
+HuskHomes currently supports the languages listed below, which you can set in config.yml to populate the file.
 [Learn how to help localize HuskHomes to your language](https://github.com/WiIIiam278/HuskHomes2/wiki/Translating-HuskHomes).
+### Supported Languages
+* en-gb (English) by William278
+* de-de (German) by RohFrenzy
+* zh-tw (Chinese, Taiwanese Mandarin) by 咖波
 
 ## Placeholders
 Most of the messages have placeholders that the plugin will automatically populate. They follow an order in terms of %1% gets populated with the correct text, followed by %2%; so when updating the messages take care to ensure that the order of the placeholders remains.
