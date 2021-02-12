@@ -18,7 +18,7 @@ You will need a mySQL Database setup to enable Bungee features
 4. For each server, navigate to HuskHomes/config.yml and change the following settings
     1. Under `data_storage_options`, change the `storage_type` from `SQLite` to `mySQL`
     2. Fill in your mySQL credentials under `mysql_credentials`
-    3. Under `bungee_options:`, set `enable_bungee_mode` to `true` and change the `server_id` to match the name of that server on the bungee network (e.g if you move to it using /server lobby, put "lobby" there). You don't need to change `cluster_id`, unless you are planning on having multiple "clusters" of servers using HuskHomes.
+    3. Under `bungee_options:`, set `enable_bungee_mode` to `true` and change the `server_id` to match the name of that server on the bungee network (e.g if you move to it using /server lobby, put "lobby" there). You don't need to change `cluster_id`, unless you are planning on having multiple "clusters" of servers using HuskHomes. (see [here](https://github.com/WiIIiam278/HuskHomes2/wiki/Multi-cluster setup) for how to do that)
     4. Modify other settings as appropriate
 5. If you're using a permissions plugin, ensure permissions are set correctly
 6. Start the servers you installed HuskHomes on and you should be good to go!
