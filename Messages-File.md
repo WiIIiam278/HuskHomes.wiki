@@ -8,6 +8,7 @@ HuskHomes currently supports the languages listed below, which you can set in co
 * en-gb (English) by William278
 * de-de (German) by RohFrenzy
 * zh-tw (Chinese, Taiwanese Mandarin) by 咖波
+* ru (Russian) by imDaniX
 
 ## Placeholders
 Most of the messages have placeholders that the plugin will automatically populate. They follow an order in terms of %1% gets populated with the correct text, followed by %2%; so when updating the messages take care to ensure that the order of the placeholders remains.
