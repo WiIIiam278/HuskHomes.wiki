@@ -15,6 +15,7 @@
 * [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
 * [Economy Integration](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
 * [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
+* [Multi-cluster setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Multi-cluster-setup)
 
 ## Developers
 * [API](https://github.com/WiIIiam278/HuskHomes2/wiki/API)
