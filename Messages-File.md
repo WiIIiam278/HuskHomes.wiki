@@ -8,6 +8,7 @@ HuskHomes currently supports the languages listed below, which you can set in co
 * en-gb (English) by William278
 * de-de (German) by RohFrenzy
 * zh-tw (Chinese, Taiwanese Mandarin) by 咖波
+* pl (Polish) by ReferTV
 * ru (Russian) by imDaniX
 
 ## Placeholders
