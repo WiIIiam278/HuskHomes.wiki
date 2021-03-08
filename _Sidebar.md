@@ -1,5 +1,6 @@
 # HuskHomes Wiki
 * [Download HuskHomes](https://www.spigotmc.org/resources/huskhomes.83767/)
+* [Discord Support](https://discord.gg/tVYhJfyDWG)
 * [Front page](https://github.com/WiIIiam278/HuskHomes2/wiki/)
 ## Installing
 * [Setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Setup)
