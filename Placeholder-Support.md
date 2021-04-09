@@ -1,12 +1,12 @@
 HuskHomes supports **placeholders** via the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) through a [special expansion](https://github.com/WiIIiam278/HuskHomes-Expansion/).
 
 ## Setup
-1. Install PAPI and HuskHomes (version 2.3.1+) on your server.
-2. Run `/papi ecloud download HuskHomes` to download the HuskHomes expansion.
-   * If that doesn't work, download `HuskHomes-Expansion.jar` from the [PlaceholderAPI eCloud](https://api.extendedclip.com/expansions/huskhomes/) and manually place this in your expansions directory under `/plugins/PlaceholderAPI/expansions`.
+1. Install PAPI and HuskHomes (version 2.3.1+) on your server
+2. Run `/papi ecloud download HuskHomes` to download the HuskHomes expansion
+   * If that doesn't work, download `HuskHomes-Expansion.jar` from the [PlaceholderAPI eCloud](https://api.extendedclip.com/expansions/huskhomes/) and manually place this in your expansions directory under `/plugins/PlaceholderAPI/expansions`
 3. Type `/papi reload` or restart the server
-4. You will now be able to make use of the supported placeholders (see below).
-   * You can test these in-game with the `/papi bcparse <player> <placeholder>` command.
+4. You will now be able to make use of the supported placeholders (see below)
+   * You can test these in-game with the `/papi bcparse <player> <placeholder>` command
 
 ## Placeholders
 Placeholder | Details
