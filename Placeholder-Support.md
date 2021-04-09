@@ -1,4 +1,4 @@
-HuskHomes supports **placeholders** via the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) through a special expansion.
+HuskHomes supports **placeholders** via the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) through a [special expansion](https://github.com/WiIIiam278/HuskHomes-Expansion/).
 
 ## Setup
 1. Install PAPI and HuskHomes (version 2.3.1+) on your server.
