@@ -2,10 +2,10 @@
 * [Download HuskHomes](https://www.spigotmc.org/resources/huskhomes.83767/)
 * [Discord Support](https://discord.gg/tVYhJfyDWG)
 * [Front page](https://github.com/WiIIiam278/HuskHomes2/wiki/)
+
 ## Installing
 * [Setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Setup)
 * [Config.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Config-File)
-* [Permissions](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions)
 * [Messages File](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
 
 ## Migrating
@@ -14,9 +14,13 @@
 
 ## Using
 * [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
+* [Permissions](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions)
+* [Multi-cluster setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Multi-cluster-setup)
+
+## Integrations
 * [Economy Integration](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
 * [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
-* [Multi-cluster setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Multi-cluster-setup)
+* [Placeholders](https://github.com/WiIIiam278/HuskHomes2/wiki/Placeholder-Support)
 
 ## Developers
 * [API](https://github.com/WiIIiam278/HuskHomes2/wiki/API)
