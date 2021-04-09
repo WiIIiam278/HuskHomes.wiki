@@ -1,11 +1,11 @@
 HuskHomes supports **placeholders** via the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) through a special expansion.
 
-# Setup
+## Setup
 1. Install PAPI and HuskHomes (version 2.3.1+) on your server.
 2. Download the HuskHomes expansion from the [PAPI eCloud](https://api.extendedclip.com/expansions/huskhomes/) and place this in your expansions directory under `/plugins/PlaceholderAPI/expansions`.
 3. You will now be able to make use of the supported placeholders (see below)
 
-# Placeholders
+## Placeholders
 Placeholder | Details
 ------------ | ------------ 
 `%huskhomes_homes_set%` | Number of homes that player has set
