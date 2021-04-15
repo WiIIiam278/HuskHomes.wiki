@@ -8,7 +8,7 @@ Command | Usage | Description | Permission
 /sethome | `/sethome <name>` | Set a new home | `huskhomes.sethome`
 /delhome | `/delhome <name>` | Delete a home | `huskhomes.delhome`
 /edithome | `/edithome <home> rename <text>`<br/>`/edithome <home> description <text>`<br/>`/edithome location`<br/>`/edithome <public/private>`| Edit home name/description, update location, toggle privacy|  `huskhomes.edithome`<br >`huskhomes.edithome.public` (to allow making a public home)
-/warp| `/warp <name>` | Teleport to a warp | `huskhomes.warp`
+/warp| `/warp <name>` | Teleport to a warp | `huskhomes.warp` (See **Note 1**)
 /setwarp | `/setwarp <name>` | Set a new warp | `huskhomes.setwarp`
 /delwarp | `/delwarp <name>` | Delete a warp | `huskhomes.delwarp`
 /editwarp | `/editwarp <warp> rename <text>`<br/>`/editwarp <warp> description <text>`<br/>`/editwarp location`| Edit warp name/description & update location|  `huskhomes.editwarp`
@@ -26,6 +26,8 @@ Command | Usage | Description | Permission
 /setspawn | `/setspawn` | Update the location of spawn | `huskhomes.spawn.set`
 /rtp | `/rtp` | Randomly teleport to the wild | `huskhomes.rtp`
 /huskhomes | `/huskhomes <about/update/reload>` | View plugin info, check for updates, reload config | `huskhomes.about`<br >`huskhomes.version_checker`<br >`huskhomes.reload`
+
+**Note 1**: It's possible to restrict the usage of warps using permissions, meaning players need a permission (`huskhomes.warp.<warp_name>`) to use warps. [Click here for how to do this](https://github.com/WiIIiam278/HuskHomes2/wiki/Permission-restricted-Warps).
 
 ## Aliases
 > ⚠️ Tip: You can create your own custom aliases in the Commands.yml file provided by Spigot!
