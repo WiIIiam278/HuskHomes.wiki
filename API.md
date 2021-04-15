@@ -57,7 +57,7 @@ if (huskHomes != null) {
         return;
     }
     HuskHomesAPI huskHomesAPI = huskHomes.getAPI();
-    // Do stuff with the API here
+    // Do stuff with the API
     // e.g huskHomesAPI.getWarpCount();
 }
 ```
