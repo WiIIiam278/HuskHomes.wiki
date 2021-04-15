@@ -13,5 +13,5 @@ warp_command:
 3. Change `require_permission:` under `permission_restrictions` to true.
 4. Type `/huskhomes reload` in-game or restart the server.
 5. Apply permissions to players and groups to grant them access to use certain warps.
-  * The default permission node for granting people homes is `huskhomes.warp.<warp_name>`
-  * If you'd like, you can change the prefix of the format by modifying the `format` string in config.yml under `permission_restrictions`.
+    * The default permission node for granting people homes is `huskhomes.warp.<warp_name>`
+    * If you'd like, you can change the prefix of the format by modifying the `format` string in config.yml under `permission_restrictions`.
