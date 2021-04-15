@@ -29,6 +29,13 @@ Command | Usage | Description | Permission
 
 **Note 1**: It's possible to restrict the usage of warps using permissions, meaning players need a permission (`huskhomes.warp.<warp_name>`) to use warps. [Click here for how to do this](https://github.com/WiIIiam278/HuskHomes2/wiki/Permission-restricted-Warps).
 
+## Console commands
+Commands are player-only with some exceptions:
+* `/huskhomes` along with the migrator can be run from console
+* `/warp` and `/phome` can be run by console:
+   * `/warp <warp> <player>` to instantly force-teleport a player to a warp.
+   * `/phome <owner_name.home_name>` <player> to instantly force-teleport a player to a home.
+
 ## Aliases
 > ⚠️ Tip: You can create your own custom aliases in the Commands.yml file provided by Spigot!
 * `/homelist`: /homes, /listhomes
