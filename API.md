@@ -52,7 +52,10 @@ The [HuskHomes Javadocs](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskHo
 ## Code example
 ```java
 HuskHomes huskHomes = (HuskHomes) Bukkit.getPluginManager().getPlugin("HuskHomes");
-if (huskHomes != null && huskHomes.isEnabled()) {
+if (huskHomes != null) {
+    if (!huskHomes.isEnabled()) {
+        return;
+    }
     HuskHomesAPI huskHomesAPI = huskHomes.getAPI();
     // Do stuff with the API here
     // e.g huskHomesAPI.getWarpCount();
