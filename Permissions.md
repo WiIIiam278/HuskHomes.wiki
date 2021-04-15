@@ -36,6 +36,9 @@ Using the following permission nodes...
 
 ...it is possible to control per group/user how many sethomes they can make, and for servers using HuskHomes' economy features, how many home slots they get for free when joining.
 
+## Restricting warps behind permissions
+It's possible to restrict the usage of warps using permissions, meaning players need permission to use warps. [Click here for how to do this](https://github.com/WiIIiam278/HuskHomes2/wiki/Permission-restricted-Warps).
+
 ## Restricting Sethome in GriefPrevention claims
 If you run GriefPrevention and you would like to restrict people setting homes within other player's claims unless they have access trust, you can do this through the GriefPrevention configuration file.
 1. Navigate to `plugins/GriefPreventionData/config.yml`
