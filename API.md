@@ -21,7 +21,7 @@ Then, add the dependency in your `<dependencies> </dependencies>` section of the
 <dependency>
     <groupId>com.github.WiIIiam278</groupId>
     <artifactId>HuskHomes2</artifactId>
-    <version>2.1.3</version>
+    <version>2.4</version>
 </dependency>
 ```
 
