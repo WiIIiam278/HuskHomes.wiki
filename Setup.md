@@ -1,5 +1,5 @@
 # Setup
-This page outlines how to install HuskHomes. HuskHomes was developed for Minecraft 1.16.4 and runs on Spigot and Paper (recommended).
+This page outlines how to install HuskHomes. HuskHomes was developed for Minecraft 1.16.5 and runs on Spigot and Paper (recommended).
 HuskHomes is designed to work on both a single spigot server and a network of spigot servers. When bungee mode is enabled, the plugin communicates with itself on other servers through the plugin messaging channel to allow for teleports, teleport requests, homes and more to be handled cross-server.
 
 ## Setup for a single server
