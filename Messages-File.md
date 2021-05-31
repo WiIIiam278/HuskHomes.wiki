@@ -26,6 +26,7 @@ To use an apostrophe or quotation mark in your message, prefix it with an additi
 
 HuskHomes is formatted with MineDown. The table below outlines the basic formatting options available for messages, although advanced MineDown syntax options are supported. Note that not all of the customization strings are formatted using MineDown; chat buttons, chat button hover tool-tips & item list dividers are not formatted.
 
+### Classic Syntax
  Description   | Syntax             | More Info
  --------------|--------------------|---------------------------------------------------------------------
  Color legacy  |` &6Text           `| [Formatting codes](https://minecraft.gamepedia.com/Formatting_codes)
@@ -40,6 +41,42 @@ HuskHomes is formatted with MineDown. The table below outlines the basic formatt
  Underlined    |` __Text__         `| 
  Strikethrough |` ~~Text~~         `| 
  Obfuscated    |` ??Text??         `| 
+
+### Simple Syntax
+ Description                    | Syntax
+ -------------------------------|---------------------------------------------------------
+ General syntax                 |` [Text](text-color text-formatting... link hover text) `
+ Simple Link                    |` [Text](https://example.com)                           `
+ Simple Command                 |` [Text](/command to run)                               `
+ Link + Hover                   |` [Text](https://example.com Hover Text)                `
+ Text formatting                |` [Text](blue underline)                                `
+ Gradient                       |` [Text](#fff-#000)                                     `
+ Rainbow                        |` [Text](rainbow)                                       `
+ Phased Rainbow                 |` [Text](rainbow:20)                                       `
+ Text formatting + Link + Hover |` [Text](#0000ff underline https://example.com Hover Text) `
+ 
+### Advanced Syntax
+ Description        | Syntax                                 | More Info
+ -------------------|----------------------------------------|----
+ General syntax     |` [Text](action=value)                 `| [ClickEvent.Action](https://ci.md-5.net/job/BungeeCord/ws/chat/target/apidocs/net/md_5/bungee/api/chat/ClickEvent.Action.html), [HoverEvent.Action](https://ci.md-5.net/job/BungeeCord/ws/chat/target/apidocs/net/md_5/bungee/api/chat/HoverEvent.Action.html)
+ Link               |` [Text](open_url=https://example.com) `|
+ Color              |` [Text](color=red)                    `| [Color names](https://minecraft.gamepedia.com/Formatting_codes)
+ RGB Hex Color      |` [Text](color=#ff00ff)                `| Full hexadecimal format
+ RGB Hex Color      |` [Text](color=#f0f)                   `| Short format (equivalent to long one)
+ RGB Color Gradient |` [Text](color=#fff-#000)              `| Gradient of two colors. (Supports all color forms)
+ RGB Color Gradient |` [Text](color=#fff-#333-#222)         `| Gradient of three colors.
+ RGB Rainbow        |` [Text](color=rainbow)                `| An RGB rainbow.
+ Phased RGB Rainbow |` [Text](color=rainbow:50)             `| An RGB rainbow with a specific phase.
+ Formatting         |` [Text](format=underline,bold)        `|
+ Font               |` [Text](font=custom_font)             `| Set a custom font from a resource pack
+ Run Command        |` [Text](run_command=/command string)  `| Run command on click
+ Suggest Command    |` [Text](suggest_command=/command)     `| Suggest a command on click
+ Simple Hover       |` [Text](hover=Hover Text)             `| Show hover text
+ Hover Text         |` [Text](show_text=Hover Text)         `| Show hover text
+ Hover Entity Info  |` [Text](show_entity=uuid:pig Name)    `| Show entity information.
+ Hover Item Info    |` [Text](show_item=stone*2 nbt...)     `| Show item information, additional information needs to be provided as a string of the nbt in json
+ Insertion          |` [Text](insert=insert into input)     `| Insert into input on shift click, can be combined with other events
+
 
 ## Example (English) Messages.yml
 ```yml
