@@ -1,4 +1,6 @@
-**HuskHomes2 will automatically migrate data from HuskHomes1 (versions 1.5.x) on startup**. To upgrade, simply drag and drop the HuskHomes2 jar and delete the old HuskHomes 1 jar and it will migrate all your settings, homes and public homes over to the new format.
+> ⚠️ As of HuskHomes 2.5, the legacy migration function has been removed. To upgrade from HuskHomes versions 1.5.x to the latest version, please use HuskHomes 2.4.1 and then upgrade again to 2.5!
+
+HuskHomes2 versions 2.0 - 2.4.1 will automatically migrate data from HuskHomes1 (versions 1.5.x) on startup. To upgrade, simply drag and drop the HuskHomes2 (versions 2.0-2.4.1) jar and delete the old HuskHomes 1 jar and it will migrate all your settings, homes and public homes over to the new format.
 
 As HuskHomes2 uses a different database layout from HuskHomes 1.5.x, it will generate new tables for you on startup:
 ```yaml
