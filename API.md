@@ -21,7 +21,7 @@ Then, add the dependency in your `<dependencies> </dependencies>` section of the
 <dependency>
     <groupId>com.github.WiIIiam278</groupId>
     <artifactId>HuskHomes2</artifactId>
-    <version>2.4.1</version>
+    <version>2.6.1</version>
 </dependency>
 ```
 
@@ -40,7 +40,7 @@ allprojects {
 Then, add the dependency in the dependencies section of the same file
 ```gradle
 dependencies {
-        implementation 'com.github.WiIIiam278:HuskHomes2:Tag'
+        implementation 'com.github.WiIIiam278:HuskHomes2:2.6.1'
 }
 ```
 
@@ -56,7 +56,7 @@ if (huskHomes != null) {
     if (!huskHomes.isEnabled()) {
         return;
     }
-    HuskHomesAPI huskHomesAPI = huskHomes.getAPI();
+    HuskHomesAPI huskHomesAPI = HuskHomesAPI.getInstance();
     // Do stuff with the API
     // e.g huskHomesAPI.getWarpCount();
 }
