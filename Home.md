@@ -8,26 +8,26 @@ Welcome to the HuskHomes Wiki, the documentation and help pages for the homes an
 
 # Guides
 ## Installing
-* [Setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Setup)
-* [Config.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Config-File)
-* [Messages File](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
+* [[Setup]]
+* [Config.yml](Config-File)
+* [[Messages File]]
 
 ## Migrating
-* [EssentialsX](https://github.com/WiIIiam278/HuskHomes2/wiki/EssentialsX-Migration)
-* [HuskHomes 1.5.x](https://github.com/WiIIiam278/HuskHomes2/wiki/HuskHomes1-Migration)
+* [From EssentialsX](EssentialsX-Migration)
+* [From HuskHomes 1.5.x](HuskHomes1-Migration)
 
 ## Using
-* [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
-* [Permissions](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions)
-* [Multi-cluster setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Multi-cluster-setup)
-* [HuskHomesGUI](https://github.com/WiIIiam278/HuskHomes2/wiki/HuskHomesGUI)
+* [[Commands]]
+* [[Permissions]]
+* [[Multi-cluster setup]]
+* [[HuskHomesGUI]]
 
 ## Integrations
-* [Economy Integration](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
-* [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
-* [Placeholders](https://github.com/WiIIiam278/HuskHomes2/wiki/Placeholder-Support)
+* [Economy Integration](Economy-Support)
+* [[Dynmap Support]]
+* [Placeholders](Placeholder-Support)
 
 ## Developers
-* [API](https://github.com/WiIIiam278/HuskHomes2/wiki/API)
-* [Events](https://github.com/WiIIiam278/HuskHomes2/wiki/Events)
-* [Translate](https://github.com/WiIIiam278/HuskHomes2/wiki/Translating-HuskHomes)
+* [[API]]
+* [API Events](Events)
+* [Help # Translate](Translating-HuskHomes)
