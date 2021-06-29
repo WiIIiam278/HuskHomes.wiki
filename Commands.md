@@ -1,4 +1,3 @@
-# HuskHomes Commands
 HuskHomes has a large amount of commands. See below for a table detailing all of them, and at the bottom of the page a list of useful command aliases.
 
 ## Commands Table
