@@ -30,4 +30,4 @@ Welcome to the HuskHomes Wiki, the documentation and help pages for the homes an
 ## Developers
 * [[API]]
 * [API Events](Events)
-* [Help # Translate](Translating-HuskHomes)
+* [Translate](Translating-HuskHomes)
