@@ -1,4 +1,4 @@
-HuskHomes has a large number of permissions for all of the commands and administration functions. The [[Commands]] table also has associated permissions next to it.
+HuskHomes has a large number of permissions for all of the commands and administration functions. The [[Commands]] table also has all the commands' associated permissions next to it.
 
 ## Permission Node table
 Node | Details
