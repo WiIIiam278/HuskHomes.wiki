@@ -1,4 +1,3 @@
-# Economy Support
 HuskHomes supports a number of optional economy features through Vault. This page outlines how to enable and configure Vault/economy integration with the plugin.
 
 ## Enabling economy features
