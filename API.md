@@ -62,4 +62,4 @@ if (huskHomes != null) {
 }
 ```
 
-The HuskHomes API also provides events, which are also cancellable. See the [Events API documentation for more on those](https://github.com/WiIIiam278/HuskHomes2/wiki/Events).
+The HuskHomes API also provides events, which are also cancellable. See the [Events API documentation for more on those](Events).
