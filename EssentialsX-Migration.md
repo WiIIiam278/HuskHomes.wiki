@@ -11,4 +11,4 @@ HuskHomes supports migration from the EssentialsX plugin through a console comma
 6. The migrator will begin migrating all data from the `plugins/Essentials/userdata` folder, followed by all the warps from `plugins/Essentials/warps` and then the spawn position from `plugins/Essentials/spawn.yml`.
 7. Once the migrator has finished, ensure that it worked correctly by teleporting to a home or warp.
 8. Once you have verified the data has transferred properly, you should restart the server
-9. (Optional) You can now safely delete the EssentialsX Homes data.
+9. _(Optional)_ You can now safely delete the EssentialsX Homes data.
