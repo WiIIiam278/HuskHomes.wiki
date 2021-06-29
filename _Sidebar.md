@@ -15,7 +15,7 @@
 &nbsp;&nbsp;&nbsp;👮 [[Permissions]]  
 **Integrations**  
 &nbsp;&nbsp;&nbsp;💻 [[HuskHomesGUI]]  
-&nbsp;&nbsp;&nbsp;💵 [[Economy Integration]]  
+&nbsp;&nbsp;&nbsp;💰 [[Economy Integration]]  
 &nbsp;&nbsp;&nbsp;🗺️ [[Map Integration]]  
 &nbsp;&nbsp;&nbsp;✍️ [Placeholders](Placeholder-Support)  
 **Developers**  
