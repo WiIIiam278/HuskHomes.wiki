@@ -1,29 +1,24 @@
-# HuskHomes Wiki
-* [Download HuskHomes](https://www.spigotmc.org/resources/huskhomes.83767/)
-* [Discord Support](https://discord.gg/tVYhJfyDWG)
-* [Front page](https://github.com/WiIIiam278/HuskHomes2/wiki/)
-
-## Installing
-* [Setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Setup)
-* [Config.yml](https://github.com/WiIIiam278/HuskHomes2/wiki/Config-File)
-* [Messages File](https://github.com/WiIIiam278/HuskHomes2/wiki/Messages-File)
-
-## Migrating
-* [EssentialsX](https://github.com/WiIIiam278/HuskHomes2/wiki/EssentialsX-Migration)
-* [HuskHomes 1.5.x](https://github.com/WiIIiam278/HuskHomes2/wiki/HuskHomes1-Migration)
-
-## Using
-* [Commands](https://github.com/WiIIiam278/HuskHomes2/wiki/Commands)
-* [Permissions](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions)
-* [Multi-cluster setup](https://github.com/WiIIiam278/HuskHomes2/wiki/Multi-cluster-setup)
-* [HuskHomesGUI](https://github.com/WiIIiam278/HuskHomes2/wiki/HuskHomesGUI)
-
-## Integrations
-* [Economy Integration](https://github.com/WiIIiam278/HuskHomes2/wiki/Economy-Support)
-* [Dynmap Support](https://github.com/WiIIiam278/HuskHomes2/wiki/Dynmap-Support)
-* [Placeholders](https://github.com/WiIIiam278/HuskHomes2/wiki/Placeholder-Support)
-
-## Developers
-* [API](https://github.com/WiIIiam278/HuskHomes2/wiki/API)
-* [Events](https://github.com/WiIIiam278/HuskHomes2/wiki/Events)
-* [Translate](https://github.com/WiIIiam278/HuskHomes2/wiki/Translating-HuskHomes)
+**HuskHomes Wiki**  
+&nbsp;&nbsp;&nbsp;🏠 [[Home]]  
+&nbsp;&nbsp;&nbsp;📂 [Download HuskHomes](https://www.spigotmc.org/resources/huskhomes.83767/)  
+&nbsp;&nbsp;&nbsp;💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
+**Installation**  
+&nbsp;&nbsp;&nbsp;📚 [[Setup]]  
+&nbsp;&nbsp;&nbsp;🔗 [[Multi-cluster setup]]  
+&nbsp;&nbsp;&nbsp;⏬ [[EssentialsX Migration]]  
+&nbsp;&nbsp;&nbsp;⏫ [HuskHomes 1.5.x Migration](HuskHomes1-Migration)  
+**Configuration**  
+&nbsp;&nbsp;&nbsp;📄 [[Config File]]  
+&nbsp;&nbsp;&nbsp;📝 [[Messages File]]  
+**Integrations**  
+&nbsp;&nbsp;&nbsp;💻 [[HuskHomesGUI]]  
+&nbsp;&nbsp;&nbsp;💵 [[Economy Integration]]  
+&nbsp;&nbsp;&nbsp;🗺️ [[Map Integration]]  
+&nbsp;&nbsp;&nbsp;✍️ [Placeholders](Placeholder-Support)  
+**Using**  
+&nbsp;&nbsp;&nbsp;🖥️ [[Commands]]  
+&nbsp;&nbsp;&nbsp;👮 [[Permissions]]  
+**Developers**  
+&nbsp;&nbsp;&nbsp;📦 [[API]]  
+&nbsp;&nbsp;&nbsp;🌟 [API Events](Events)  
+&nbsp;&nbsp;&nbsp;🎏 [Translate](Translating-HuskHomes)  
