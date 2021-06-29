@@ -10,14 +10,14 @@
 **Configuration**  
 &nbsp;&nbsp;&nbsp;📄 [[Config File]]  
 &nbsp;&nbsp;&nbsp;📝 [[Messages File]]  
+**Using**  
+&nbsp;&nbsp;&nbsp;🖥️ [[Commands]]  
+&nbsp;&nbsp;&nbsp;👮 [[Permissions]]  
 **Integrations**  
 &nbsp;&nbsp;&nbsp;💻 [[HuskHomesGUI]]  
 &nbsp;&nbsp;&nbsp;💵 [[Economy Integration]]  
 &nbsp;&nbsp;&nbsp;🗺️ [[Map Integration]]  
 &nbsp;&nbsp;&nbsp;✍️ [Placeholders](Placeholder-Support)  
-**Using**  
-&nbsp;&nbsp;&nbsp;🖥️ [[Commands]]  
-&nbsp;&nbsp;&nbsp;👮 [[Permissions]]  
 **Developers**  
 &nbsp;&nbsp;&nbsp;📦 [[API]]  
 &nbsp;&nbsp;&nbsp;🌟 [API Events](Events)  
