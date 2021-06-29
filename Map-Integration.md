@@ -10,8 +10,8 @@ If enabled, HuskHomes will add markers to your map showing the location of publi
 3. Scroll down until you find the `map_integration` setting in config.
 4. Under `map_integration`, make sure `enabled:` is set to `true`
 5. Also under `map_integration`, ensure `plugin:` is set to one of the supported plugins:
-   * `'dynmap'` for [Dynmap](https://github.com/webbukkit/dynmap) 
-   * `'BlueMap'` for [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/)
+   * `'dynmap'` for 🗺️ [Dynmap](https://github.com/webbukkit/dynmap) 
+   * `'BlueMap'` for 💙 [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/)
 6. Start your server and it will populate your map with markers wherever there are public homes or warps.
 
 ## Advanced options
@@ -40,7 +40,7 @@ map_integration:
 ```
 
 ### Changing the marker icons (Dynmap only)
-> ⚠️ This only applies for Dynmap users
+> ⚠️ This only applies for 🗺️ [Dynmap](https://github.com/webbukkit/dynmap) users
 
 If you are using Dynmap and would like to customise the marker icon that appears for public homes or warps, you can do so by changing the following settings to one of the marker icons provided by Dynmap. See below for a list of the different marker options.
 ```yml
