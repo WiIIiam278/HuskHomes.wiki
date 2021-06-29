@@ -1,3 +1,5 @@
+> ℹ️ Follow the regular [[Setup]] guide before doing this first!
+
 As of HuskHomes 2.1.3 it's possible to have **multiple independent clusters of servers linked with HuskHomes** installed running through the same proxy server (Bungee/Waterfall). This works as explained in the diagram below
 
 ## Diagram
