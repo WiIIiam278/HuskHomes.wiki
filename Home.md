@@ -1,4 +1,4 @@
-[![Header](https://i.imgur.com/hIc0zzr.png "Header")](https://www.spigotmc.org/resources/huskhomes.83767/)
+[![Header](https://i.imgur.com/jh0IKyM.png "Header")](https://www.spigotmc.org/resources/huskhomes.83767/)
 # HuskHomes Wiki
 Welcome to the HuskHomes Wiki, the documentation and help pages for the homes and teleportation suite developed by William278.
 
