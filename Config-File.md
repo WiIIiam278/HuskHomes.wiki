@@ -7,7 +7,7 @@ This page provides an annotated version of the `config.yml` file that explains w
 # |       HuskHomes Config       |
 # |    Developed by William278   |
 #  ------------------------------
-# Configuration guide: https://github.com/WiIIiam278/HuskHomes2/wiki
+# Configuration guide: https://github.com/WiIIiam278/HuskHomes2/wiki/Config-File
 
 language: 'en-gb' # The plugin language
 check_for_updates: true # Whether to check for plugin updates on startup.
