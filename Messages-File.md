@@ -8,6 +8,7 @@ HuskHomes currently supports the languages listed below, which you can set in co
 #### Supported in the latest version
 * en-gb (English) by William278
 * it-it (Italian) by Vi11ag3r
+* zh-cn (Simplified Chinese) by SnivyJ
 
 #### Supported in versions 2.0 - 2.4.1
 > ℹ️ Why were languages removed in v2.5? Because version 2.5 overhauled the language file quite significantly in terms of formatting, style and changing around a bunch of strings, such that the old language files became outdated. Please get in touch or submit a pull request if you'd like to update them or want to translate the plugin in your language.
