@@ -10,11 +10,13 @@ Node | Details
 `huskhomes.home` | Allows you to teleport to a home
 `huskhomes.sethome` | Allows you to set homes
 `huskhomes.delhome` | Allows you to delete homes
+`huskhomes.delhome.all` | Allows you to delete all of your homes with one command
 `huskhomes.publichome` | Allows you to teleport to public homes
 `huskhomes.edithome` | Allows you to edit homes (such as rename, change description, etc)
 `huskhomes.warp` | Allows you to teleport to a warp
 `huskhomes.setwarp` | Allows you to set warps
 `huskhomes.delwarp` | Allows you to delete warps
+`huskhomes.delwarp.all` | Allows you to delete all warps with one command
 `huskhomes.editwarp` | Allows you to edit warps (such as rename, change description, etc)
 `huskhomes.back` | Allows you to return to your previous position with /back
 `huskhomes.back.death` | Allows you to return to where you died with /back
@@ -25,6 +27,8 @@ Node | Details
 `huskhomes.version_checker` | Lets you see a message when you join telling you if the plugin is up to date, and lets you access /huskhomes update to do the same.
 `huskhomes.tp` | Allows you to force teleport to someone or teleport someone to you and allows you to teleport to a specific location (x/y/z)
 `huskhomes.tprequest` | Allows you to request to teleport to someone or teleport someone to you
+`huskhomes.tpignore` | Allows you to toggle ignoring or listening to teleport requests
+`huskhomes.tpoffline` | Allows you to teleport to where an offline player last logged off from
 `huskhomes.spawn` | Allows you to use the /spawn command (command must be enabled in config too)
 `huskhomes.spawn.set` | Allows you to set the location of the /spawn command with /setspawn
 `huskhomes.edithome.public` | Allows you to edit a home and then make it public.
