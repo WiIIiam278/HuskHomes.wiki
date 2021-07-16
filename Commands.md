@@ -5,22 +5,24 @@ Command | Usage | Description | Permission
 ------------ | ------------ | ------------- | -------------
 /home | `/home <name>` | Return to a home | `huskhomes.home`
 /sethome | `/sethome <name>` | Set a new home | `huskhomes.sethome`
-/delhome | `/delhome <name>` | Delete a home | `huskhomes.delhome`
+/delhome | `/delhome <name/all>` | Delete a home | `huskhomes.delhome`<br >`huskhomes.delhome.all`
 /edithome | `/edithome <home> rename <text>`<br/>`/edithome <home> description <text>`<br/>`/edithome location`<br/>`/edithome <public/private>`| Edit home name/description, update location, toggle privacy|  `huskhomes.edithome`<br >`huskhomes.edithome.public` (to allow making a public home)
 /warp| `/warp <name>` | Teleport to a warp | `huskhomes.warp` (See **Note 1**)
 /setwarp | `/setwarp <name>` | Set a new warp | `huskhomes.setwarp`
-/delwarp | `/delwarp <name>` | Delete a warp | `huskhomes.delwarp`
+/delwarp | `/delwarp <name/all>` | Delete a warp | `huskhomes.delwarp`<br >`huskhomes.delwarp.all`
 /editwarp | `/editwarp <warp> rename <text>`<br/>`/editwarp <warp> description <text>`<br/>`/editwarp location`| Edit warp name/description & update location|  `huskhomes.editwarp`
 /publichome | `/publichome <owner_name.home_name>` | Teleport to a public home | `huskhomes.publichome`
 /homelist | `/homelist [page no.]` | List your homes | `huskhomes.home`
 /publichomelist | `/publichomelist [page no.]` | List all public homes | `huskhomes.publichome`
 /back | `/back` | Return to your previous position | `huskhomes.back`<br >`huskhomes.back.death` (to allow /back from where you died)
 /tp | `/tp <player>`<br/>`/tp <x> <y> <z> [world] [server]` | Teleport to a player or a location | `huskhomes.tp`
-/tphere | `/tphere <player>` |Teleport another player to you | `huskhomes.tp`
+/tphere | `/tphere <player>` | Teleport another player to you | `huskhomes.tp`
 /tpa | `/tpa <player>` | Request teleport another player | `huskhomes.tprequest`
-/tpahere | `/tpahere <player>` |Request teleport another player to you | `huskhomes.tprequest`
+/tpahere | `/tpahere <player>` | Request teleport another player to you | `huskhomes.tprequest`
 /tpaccept | `/tpaccept` | Accept a teleport request | `huskhomes.tprequest`
 /tpdeny | `/tpdeny` | Deny a teleport request | `huskhomes.tprequest`
+/tpignore | `/tpignore` | Toggle ignoring or listening to tp requests | `huskhomes.tpignore`
+/tpoffline | `/tpoffline <player>` | Teleport to where a player logged out | `huskhomes.tpoffline`
 /spawn | `/spawn` | Teleport to spawn | `huskhomes.spawn`
 /setspawn | `/setspawn` | Update the location of spawn | `huskhomes.spawn.set`
 /rtp | `/rtp` | Randomly teleport to the wild | `huskhomes.rtp`
@@ -47,4 +49,5 @@ Commands are player-only with some exceptions:
 * `/tpahere`: /tphererequest, /tpaskhere
 * `/tpaccept`: /tpyes
 * `/tpdeny`: /tpno
+* `/tpignore`: /tpaignore, /ignoretprequests
 * `/rtp`: /wild, /randomtp, /randomteleport
