@@ -2,7 +2,7 @@
 # HuskHomes Wiki
 Welcome to the HuskHomes Wiki, the documentation and help pages for the homes and teleportation suite developed by William278.
 
-## HuskHomes Wiki
+## Browse the Wiki
 * 📂 [Download HuskHomes](https://www.spigotmc.org/resources/huskhomes.83767/)  
 * 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
 ### Installation
