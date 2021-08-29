@@ -73,16 +73,14 @@ random_teleport_command:
   range: 5000 # The radius from 0, 0 players will be randomly teleported 
 map_integration:
   enabled: false # Whether or not to enable integration with a map plugin
-  plugin: 'dynmap' # The plugin to integrate with (Dynmap or BlueMap are supported)
+  plugin: 'dynmap' # The plugin to integrate with (Dynmap, BlueMap and Pl3xMap are supported)
   markers:
     public_homes: # Settings for displaying Public Homes on your server map
       show: true
       set_name: 'Public Homes'
-      icon_id: 'house'
     warps: # Settings for displaying Warps on your server map
       show: true
       set_name: 'Warps'
-      icon_id: 'sign'
 economy_integration:
   enabled: false # Whether to enable integration with your server economy through. Vault
   free_home_slots: 5 # The number of set homes a player gets for free by default before they have to pay for more
@@ -92,5 +90,5 @@ economy_integration:
     random_teleport: 20 # How much it costs to use the /rtp command
     back: 0 # How much it costs to use the /back command
 handle_vanished_players: true # Whether or not to respect vanished players as set by another plugin
-config_file_version: 6 # An internal value; do not change this!
+config_file_version: 8 # An internal value; do not change this!
 ```
