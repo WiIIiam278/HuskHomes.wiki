@@ -1,6 +1,7 @@
 HuskHomes has optional support for integrating with popular server web map plugins. The following map plugins are supported:
 * 🗺️ [Dynmap](https://github.com/webbukkit/dynmap) 
 * 💙 [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/)
+* ⚡️ [Pl3xMap](https://github.com/pl3xgaming/Pl3xMap)
 
 If enabled, HuskHomes will add markers to your map showing the location of public homes and warps all over your server! You can then click on them to bring up information about the home/warp and a description. This can be great to allow players to plan their next journey and help identify locations on your server world.
 
@@ -12,6 +13,7 @@ If enabled, HuskHomes will add markers to your map showing the location of publi
 5. Also under `map_integration`, ensure `plugin:` is set to one of the supported plugins:
    * `'dynmap'` for 🗺️ [Dynmap](https://github.com/webbukkit/dynmap) 
    * `'BlueMap'` for 💙 [BlueMap](https://www.spigotmc.org/resources/bluemap.83557/)
+   * `'pl3xmap'` for ⚡️ [Pl3xMap](https://github.com/pl3xgaming/Pl3xMap)
 6. Start your server and it will populate your map with markers wherever there are public homes or warps.
 
 ## Advanced options
@@ -38,18 +40,3 @@ map_integration:
     warps:
         set_name: 'Warps'
 ```
-
-### Changing the marker icons (Dynmap only)
-> ⚠️ This only applies to 🗺️ [Dynmap](https://github.com/webbukkit/dynmap) users
-
-If you are using Dynmap and would like to customise the marker icon that appears for public homes or warps, you can do so by changing the following settings to one of the marker icons provided by Dynmap. See below for a list of the different marker options.
-```yml
-map_integration:
-    markers:
-      public_homes:
-        icon_id: 'house'
-    [...]
-    warps:
-        icon_id: 'sign'
-```
-[<img src="https://camo.githubusercontent.com/564f8e6e4f240bcb3dd14876b4de0ccf5535fc3117e7160924c46eeb895152bf/687474703a2f2f6d696b657072696d6d2e636f6d2f696d616765732f4d61726b6572732e706e67" width="500" />](https://github.com/webbukkit/dynmap/wiki/Using-markers#marker-icons)
