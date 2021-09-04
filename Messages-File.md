@@ -80,4 +80,4 @@ HuskHomes is formatted with MineDown. The table below outlines the basic formatt
 
 
 ## Example (English) Messages.yml
-[Project Presentation](https://github.com/username/repository/blob/master/img/octocat.png "Example (English) Messages.yml")
+[Project Presentation](https://github.com/WiIIiam278/HuskHomes2/blob/master/src/main/resources/languages/en-gb.yml "Example (English) Messages.yml")
