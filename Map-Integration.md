@@ -44,4 +44,4 @@ map_integration:
 ### Changing the marker icons
 You can replace the HuskHomes default marker icons that display on the map by navigating to /plugins/HuskHomes/marker-icons and replacing the marker icons in there with your own .png images. Marker icons should be 32x32 pixels.
 
-ℹ️ Note: Depending on your map's settings, you may have to delete the marker icons cached by the map plugin. For instance, with Dynmap, by locating the markers directory in the web tiles folder in /plugin/dynmap/ and replacing the files in there with your custom ones.
+> ℹ️ Note: Depending on your map's settings, you may have to delete the marker icons cached by the map plugin. For instance, with Dynmap, by locating the markers directory in the web tiles folder in /plugin/dynmap/ and replacing the files in there with your custom ones.
