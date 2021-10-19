@@ -2,6 +2,7 @@ This page will show you how to install HuskHomes onto a Minecraft Spigot or Pape
 
 HuskHomes is designed to work on both a single spigot server and a network of spigot servers. When bungee mode is enabled, the plugin communicates with itself on other servers through the plugin messaging channel to allow for teleports, teleport requests, homes and more to be handled cross-server.
 
+# Setup guides
 ## Setup for a single server
 1. Download HuskHomes.jar from the [resource page](https://www.spigotmc.org/resources/huskhomes.83767/).
 2. Place HuskHomes.jar in your server's plugin folder
@@ -22,3 +23,9 @@ HuskHomes is designed to work on both a single spigot server and a network of sp
     4. Modify other settings as appropriate
 5. If you're using a permissions plugin, ensure permissions are set correctly
 6. Start the servers you installed HuskHomes on and you should be good to go!
+
+# Troubleshooting
+## SQL Error: "Subquery returns multiple rows"
+The problem: This happens when you're making a cracked (offline mode) server/network and don't follow the proper Paper <--> Proxy setup instructions, which means plugins aren't able to identify players by their unique IDs, including HuskHomes.
+
+Solution: Please check the `bungee-online-mode` setting is correctly set in your `paper.yml` config. You will need to wipe your database, if you're running SQLite delete the file or MySQL you'll have to drop the tables.
