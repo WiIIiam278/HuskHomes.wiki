@@ -12,7 +12,7 @@ Command | Usage | Description | Permission
 /delwarp | `/delwarp <name/all>` | Delete a warp | `huskhomes.delwarp`<br >`huskhomes.delwarp.all`
 /editwarp | `/editwarp <warp> rename <text>`<br/>`/editwarp <warp> description <text>`<br/>`/editwarp location`| Edit warp name/description & update location|  `huskhomes.editwarp`
 /publichome | `/publichome <owner_name.home_name>` | Teleport to a public home | `huskhomes.publichome`
-/homelist | `/homelist [page no.]` | List your homes | `huskhomes.home`
+/homelist | `/homelist [player] [page no.]` | List your homes | `huskhomes.home`
 /publichomelist | `/publichomelist [page no.]` | List all public homes | `huskhomes.publichome`
 /back | `/back` | Return to your previous position | `huskhomes.back`<br >`huskhomes.back.death` (to allow /back from where you died)
 /tp | `/tp <player>`<br/>`/tp <x> <y> <z> [world] [server]` | Teleport to a player or a location | `huskhomes.tp`
@@ -27,6 +27,12 @@ Command | Usage | Description | Permission
 /setspawn | `/setspawn` | Update the location of spawn | `huskhomes.spawn.set`
 /rtp | `/rtp` | Randomly teleport to the wild | `huskhomes.rtp`
 /huskhomes | `/huskhomes <about/update/reload>` | View plugin info, check for updates, reload config | `huskhomes.about`<br >`huskhomes.version_checker`<br >`huskhomes.reload`
+
+### Admin viewing other players homes
+Administrators can view and edit other player's homes if they have these special permission nodes
+* /home <username.home name>; /homelist [username] [page number]: `huskhomes.home.other`
+* /delhome <username.home name>: `huskhomes.delhome.other`
+* /edithome <username.home name>: `huskhomes.edithome.other`
 
 **Note 1**: It's possible to restrict the usage of warps using permissions, meaning players need a permission (`huskhomes.warp.<warp_name>`) to use warps. [Click here for how to do this](https://github.com/WiIIiam278/HuskHomes2/wiki/Permission-restricted-Warps).
 
