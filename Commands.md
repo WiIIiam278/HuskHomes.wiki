@@ -16,11 +16,11 @@ Command | Usage | Description | Permission
 /publichomelist | `/publichomelist [page no.]` | List all public homes | `huskhomes.publichome`
 /back | `/back` | Return to your previous position | `huskhomes.back`<br >`huskhomes.back.death` (to allow /back from where you died)
 /tp | `/tp <player>`<br/>`/tp <x> <y> <z> [world] [server]` | Teleport to a player or a location | `huskhomes.tp`
-/tphere | `/tphere <player>` | Teleport another player to you | `huskhomes.tp`
-/tpa | `/tpa <player>` | Request teleport another player | `huskhomes.tprequest`
-/tpahere | `/tpahere <player>` | Request teleport another player to you | `huskhomes.tprequest`
-/tpaccept | `/tpaccept` | Accept a teleport request | `huskhomes.tprequest`
-/tpdeny | `/tpdeny` | Deny a teleport request | `huskhomes.tprequest`
+/tphere | `/tphere <player>` | Teleport another player to you | `huskhomes.tphere`
+/tpa | `/tpa <player>` | Request teleport another player | `huskhomes.tpa`
+/tpahere | `/tpahere <player>` | Request teleport another player to you | `huskhomes.tpahere`
+/tpaccept | `/tpaccept` | Accept a teleport request | `huskhomes.tpaccept`
+/tpdeny | `/tpdeny` | Deny a teleport request | `huskhomes.tpdeny`
 /tpignore | `/tpignore` | Toggle ignoring or listening to tp requests | `huskhomes.tpignore`
 /tpoffline | `/tpoffline <player>` | Teleport to where a player logged out | `huskhomes.tpoffline`
 /spawn | `/spawn` | Teleport to spawn | `huskhomes.spawn`
