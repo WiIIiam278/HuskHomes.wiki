@@ -25,8 +25,12 @@ Node | Details
 `huskhomes.about` | Lets you view plugin information with /huskhomes about
 `huskhomes.reload` | Allows you to reload the config files through /huskhomes reload
 `huskhomes.version_checker` | Lets you see a message when you join telling you if the plugin is up to date, and lets you access /huskhomes update to do the same.
-`huskhomes.tp` | Allows you to force teleport to someone or teleport someone to you and allows you to teleport to a specific location (x/y/z)
-`huskhomes.tprequest` | Allows you to request to teleport to someone or teleport someone to you
+`huskhomes.tp` | Allows you to force teleport to someone and allows you to teleport to a specific location (x/y/z)
+`huskhomes.tphere` | Allows you to force teleport someone to your position
+`huskhomes.tpa` | Allows you to request to teleport to someone
+`huskhomes.tpahere` | Allows you to request someone to teleport to you
+`huskhomes.tpaccept` | Allows you to accept a teleport request
+`huskhomes.tpdeny` | Allows you to decline a teleport request
 `huskhomes.tpignore` | Allows you to toggle ignoring or listening to teleport requests
 `huskhomes.tpoffline` | Allows you to teleport to where an offline player last logged off from
 `huskhomes.spawn` | Allows you to use the /spawn command (command must be enabled in config too)
