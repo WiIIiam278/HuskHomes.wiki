@@ -20,6 +20,8 @@ Node | Details
 `huskhomes.editwarp` | Allows you to edit warps (such as rename, change description, etc)
 `huskhomes.back` | Allows you to return to your previous position with /back
 `huskhomes.back.death` | Allows you to return to where you died with /back
+`huskhomes.tpall` | Allows you to teleport everyone to your location with /tpall
+`huskhomes.tpaall` | Allows you to request everyone to teleport to your location with /tpaall
 `huskhomes.rtp` | Allows you to use the /rtp command (command must be enabled in config too)
 `huskhomes.rtp.bypass_cooldown` | Lets you bypass the /rtp cooldown timer (command must be enabled in config too)
 `huskhomes.about` | Lets you view plugin information with /huskhomes about
