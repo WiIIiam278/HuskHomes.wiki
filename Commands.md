@@ -26,6 +26,8 @@ Command | Usage | Description | Permission
 /spawn | `/spawn` | Teleport to spawn | `huskhomes.spawn`
 /setspawn | `/setspawn` | Update the location of spawn | `huskhomes.spawn.set`
 /rtp | `/rtp` | Randomly teleport to the wild | `huskhomes.rtp`
+/tpall | `/tpall` | Teleport every player to your position | `huskhomes.tpall`
+/tpaall | `/tpaall` | Request teleport every player to you | `huskhomes.tpaall`
 /huskhomes | `/huskhomes <about/update/reload>` | View plugin info, check for updates, reload config | `huskhomes.about`<br >`huskhomes.version_checker`<br >`huskhomes.reload`
 
 ### Admin viewing other players homes
@@ -56,4 +58,6 @@ Commands are player-only with some exceptions:
 * `/tpaccept`: /tpyes
 * `/tpdeny`: /tpno
 * `/tpignore`: /tpaignore, /ignoretprequests
+* `/tpall`: /tphereall, /tpallhere
+* `/tpaall`: /tprequestall, /tpahereall, /tpaallhere
 * `/rtp`: /wild, /randomtp, /randomteleport
