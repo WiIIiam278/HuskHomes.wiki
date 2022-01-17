@@ -98,5 +98,5 @@ economy_integration:
     random_teleport: 20 # How much it should cost to use /rtp
     back: 0 # How much it should cost to use /back
 handle_vanished_players: true # Whether players who are vanished should not be able to be teleported/TAB completed/included in tpall and tpaall
-config_file_version: 8
+config_file_version: 8 # Internal value, do not touch.
 ```
