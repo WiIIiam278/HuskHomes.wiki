@@ -33,7 +33,7 @@ data_storage_options:
     warps_data: 'huskhomes_warp_data'
 general:
   max_sethomes: 10 # The maximum number of sethomes a player can make. Can be overridden via Permissions (See Permissions page).
-  auto_complete_player_names: true # Not to be confused with TAB completion, this will autocomplete things like /tpa William assuming you mean /tpa William278 when you execute the command.
+  auto_complete_player_names: true # Not to be confused with TAB completion. Helps correct typos with player names when executing commands.
   home_limit_permission_stacking: false # Whether or not the home limit override permissions should stack if you have multiple of them
   teleport_warmup_time: 5 # How long players need to stand still for before they teleport.
   teleport_warmup_display: ACTION_BAR # Where the warmup countdown will display; ACTION_BAR, TITLE or SUBTITLE
