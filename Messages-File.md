@@ -3,7 +3,7 @@ HuskHomes allows you to customize the message contents and format through the `m
 
 ## Localisation
 HuskHomes currently supports the languages listed below, which you can set in config.yml to populate the file.
-[Learn how to help localize HuskHomes to your language](https://github.com/WiIIiam278/HuskHomes2/wiki/Translating-HuskHomes).
+[Learn how to help localize HuskHomes to your language](Translating-HuskHomes).
 ### Supported Languages
 #### Supported in the latest version
 * en-gb (English) by William278
