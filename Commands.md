@@ -36,7 +36,7 @@ Administrators can view and edit other player's homes if they have these special
 * /delhome <username.home name>: `huskhomes.delhome.other`
 * /edithome <username.home name>: `huskhomes.edithome.other`
 
-**Note 1**: It's possible to restrict the usage of warps using permissions, meaning players need a permission (`huskhomes.warp.<warp_name>`) to use warps. [Click here for how to do this](https://github.com/WiIIiam278/HuskHomes2/wiki/Permission-restricted-Warps).
+**Note 1**: It's possible to restrict the usage of warps using permissions, meaning players need a permission (`huskhomes.warp.<warp_name>`) to use warps. [Click here for how to do this](Permission-restricted-Warps).
 
 ## Console commands
 Commands are player-only with some exceptions:
