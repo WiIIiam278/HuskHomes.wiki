@@ -4,9 +4,19 @@ Welcome to the plugin documentation wiki for HuskHomes v3.x+, the home and telep
 
 ## Guides
 * 📚 [[Setup]]
+* ⛅ [[Redis Support]]
+* 🎏 [[Translations]]
 
 ## Documentation
 * 🖥️ [[Commands]]
+* 🟩 [[Plan Hook]]
+* 🗺️ [[Map Hooks]]
+* 💵 [[Economy Hook]]
+* ⚠️ [[Strict Tpahere]]
+* 🚫 [[Restricted Warps]]
+* 🛏️ [[Global Respawning]]
+* 🌎 [[Global Spawn]]
+
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskHomes2)
