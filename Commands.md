@@ -1,63 +1,91 @@
-HuskHomes has a large amount of commands. See below for a table detailing all of them, and at the bottom of the page a list of useful command aliases.
+[![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
+# Commands & Permissions
+This page contains a table of HuskSync commands and their required permission nodes, alongside additional permission nodes.
 
-## Commands Table
-Command | Usage | Description | Permission
------------- | ------------ | ------------- | -------------
-/home | `/home <name>` | Return to a home | `huskhomes.home`
-/sethome | `/sethome <name>` | Set a new home | `huskhomes.sethome`
-/delhome | `/delhome <name/all>` | Delete a home | `huskhomes.delhome`<br >`huskhomes.delhome.all`
-/edithome | `/edithome <home> rename <text>`<br/>`/edithome <home> description <text>`<br/>`/edithome location`<br/>`/edithome <public/private>`| Edit home name/description, update location, toggle privacy|  `huskhomes.edithome`<br >`huskhomes.edithome.public` (to allow making a public home)
-/warp| `/warp <name>` | Teleport to a warp | `huskhomes.warp` (See **Note 1**)
-/setwarp | `/setwarp <name>` | Set a new warp | `huskhomes.setwarp`
-/delwarp | `/delwarp <name/all>` | Delete a warp | `huskhomes.delwarp`<br >`huskhomes.delwarp.all`
-/editwarp | `/editwarp <warp> rename <text>`<br/>`/editwarp <warp> description <text>`<br/>`/editwarp location`| Edit warp name/description & update location|  `huskhomes.editwarp`
-/publichome | `/publichome <owner_name.home_name>` | Teleport to a public home | `huskhomes.publichome`
-/homelist | `/homelist [player] [page no.]` | List your homes | `huskhomes.home`
-/publichomelist | `/publichomelist [page no.]` | List all public homes | `huskhomes.publichome`
-/back | `/back` | Return to your previous position | `huskhomes.back`<br >`huskhomes.back.death` (to allow /back from where you died)
-/tp | `/tp <player>`<br/>`/tp <x> <y> <z> [world] [server]` | Teleport to a player or a location | `huskhomes.tp`
-/tphere | `/tphere <player>` | Teleport another player to you | `huskhomes.tphere`
-/tpa | `/tpa <player>` | Request teleport another player | `huskhomes.tpa`
-/tpahere | `/tpahere <player>` | Request teleport another player to you | `huskhomes.tpahere`
-/tpaccept | `/tpaccept` | Accept a teleport request | `huskhomes.tpaccept`
-/tpdeny | `/tpdeny` | Deny a teleport request | `huskhomes.tpdeny`
-/tpignore | `/tpignore` | Toggle ignoring or listening to tp requests | `huskhomes.tpignore`
-/tpoffline | `/tpoffline <player>` | Teleport to where a player logged out | `huskhomes.tpoffline`
-/spawn | `/spawn` | Teleport to spawn | `huskhomes.spawn`
-/setspawn | `/setspawn` | Update the location of spawn | `huskhomes.spawn.set`
-/rtp | `/rtp` | Randomly teleport to the wild | `huskhomes.rtp`
-/tpall | `/tpall` | Teleport every player to your position | `huskhomes.tpall`
-/tpaall | `/tpaall` | Request teleport every player to you | `huskhomes.tpaall`
-/huskhomes | `/huskhomes <about/update/reload>` | View plugin info, check for updates, reload config | `huskhomes.about`<br >`huskhomes.version_checker`<br >`huskhomes.reload`
+| Command                                                         | Aliases                 | Description                                         | Base Permission&dagger;       |
+|-----------------------------------------------------------------|-------------------------|-----------------------------------------------------|-------------------------------|
+| `/home <name>`                                                  |                         | Teleport to a home                                  | `huskhomes.command.home`      |
+| `/sethome <name>`                                               |                         | Set a new home with given name                      | `huskhomes.command.sethome`   |
+| `/homelist [page]`                                              | `/homes`                | Get a list of your homes                            | `huskhomes.command.home`      |
+| `/delhome <name>`                                               |                         | Delete a home you previously set                    | `huskhomes.command.delhome`   |
+| `/edithome <name> [rename/description/relocate/privacy] [args]` |                         | Edit one of your homes                              | `huskhomes.command.edithome`  |
+| `/publichome [<owner_name.home_name>]`                          | `/phome`                | Teleport to a public home                           | `huskhomes.command.phome`     |
+| `/publichomelist [page]`                                        | `/phomelist`, `/phomes` | View the list of public homes                       | `huskhomes.command.phome`     |
+| `/warp <name>`                                                  |                         | Teleport to a warp                                  | `huskhomes.command.warp`      |
+| `/setwarp <name>`                                               |                         | Set a new warp with given name                      | `huskhomes.command.setwarp`   |
+| `/warplist [page]`                                              | `/warps`                | View the list of warps                              | `huskhomes.command.warp`      |
+| `/delwarp <name>`                                               |                         | Delete a warp                                       | `huskhomes.command.delwarp`   |
+| `/editwarp <name> [rename/description/relocate] [args]`         |                         | Edit a warp                                         | `huskhomes.command.editwarp`  |
+| `/tp <target> [destination]`                                    | `/tpo`                  | Teleport to another player or location              | `huskhomes.command.tp`        |
+| `/tphere <player>`                                              | `/tpohere`              | Teleport another player to you                      | `huskhomes.command.tphere`    |
+| `/tpa <player>`                                                 |                         | Request to teleport to another player               | `huskhomes.command.tpa`       |
+| `/tpahere <player>`                                             |                         | Request another player to teleport to you           | `huskhomes.command.tpahere`   |
+| `/tpaccept [player]`                                            | `/tpyes`                | Accept a teleport request                           | `huskhomes.command.tpaccept`  |
+| `/tpdecline [player]`                                           | `/tpdeny`, `/tpno`      | Decline a teleport request                          | `huskhomes.command.tpdecline` |
+| `/rtp [player]`                                                 |                         | Teleport randomly into the wild                     | `huskhomes.command.rtp`       |
+| `/tpignore`                                                     |                         | Ignore incoming teleport requests                   | `huskhomes.command.tpignore`  |
+| `/tpoffline <player>`                                           |                         | Teleport to where a player was last online          | `huskhomes.command.tpoffline` |
+| `/tpall`                                                        |                         | Teleport everyone to your position                  | `huskhomes.command.tpall`     |
+| `/tpaall`                                                       |                         | Request that everyone teleports to you              | `huskhomes.command.tpaall`    |
+| `/spawn`                                                        |                         | Teleport to spawn                                   | `huskhomes.command.spawn`     |
+| `/setspawn`                                                     |                         | Set the spawn position                              | `huskhomes.command.setspawn`  |
+| `/back`                                                         |                         | Return to your previous position, or where you died | `huskhomes.command.back`      |
+| `/huskhomes [about/help/reload/update/migrate]`                 |                         | View plugin information & reload configs            | `huskhomes.command.huskhomes` |
 
-### Admin viewing other players homes
-Administrators can view and edit other player's homes if they have these special permission nodes
-* /home <username.home name>; /homelist [username] [page number]: `huskhomes.home.other`
-* /delhome <username.home name>: `huskhomes.delhome.other`
-* /edithome <username.home name>: `huskhomes.edithome.other`
+&dagger;Required permission for basic command execution; some commands require additional permissions for certain functions (See below&hellip;)
 
-**Note 1**: It's possible to restrict the usage of warps using permissions, meaning players need a permission (`huskhomes.warp.<warp_name>`) to use warps. [Click here for how to do this](Permission-restricted-Warps).
+## Return by death on /back
+This permission controls whether users can return to where they died. Note that return by death must be enabled in the config for this to work.
+| Permission                     | Command | Description                           |
+|--------------------------------|---------|---------------------------------------|
+| `huskhomes.command.back.death` | `/back` | Use /back to return to where you died |
 
-## Console commands
-Commands are player-only with some exceptions:
-* `/huskhomes` along with the migrator can be run from console
-* `/warp` and `/phome` can be run by console:
-   * `/warp <warp> <player>` to instantly force-teleport a player to a warp.
-   * `/phome <owner_name.home_name>` <player> to instantly force-teleport a player to a home.
+## Home privacy
+This permission controls the setting of home privacy
+| Permission                           | Command                                     | Description                  |
+|--------------------------------------|---------------------------------------------|------------------------------|
+| `huskhomes.command.edithome.privacy` | `/edithome <name> privacy [public/private]` | Modify the privacy of a home |
 
-## Aliases
-> ⚠️ Tip: You can create your own custom aliases in the Commands.yml file provided by Spigot!
-* `/homelist`: /homes, /listhomes
-* `/warplist`: /listwarps
-* `/publichomelist`: /phomes, /phomelist, /listphomes, /listpublichomes
-* `/publichome`: /phome
-* `/tp`: /tpo
-* `/tphere` /tpohere
-* `/tpa`: /tprequest, /tpask
-* `/tpahere`: /tphererequest, /tpaskhere
-* `/tpaccept`: /tpyes
-* `/tpdeny`: /tpno
-* `/tpignore`: /tpaignore, /ignoretprequests
-* `/tpall`: /tphereall, /tpallhere
-* `/tpaall`: /tprequestall, /tpahereall, /tpaallhere
-* `/rtp`: /wild, /randomtp, /randomteleport
+## Accessing private homes
+These permissions allow you to use, edit and delete homes that have not been set publicly.
+| Permission                         | Command                                                                             | Description                                  |
+|------------------------------------|-------------------------------------------------------------------------------------|----------------------------------------------|
+| `huskhomes.command.home.other`     | `/homelist <player> [page]`                                                         | View a list of a user's homes                |
+| `huskhomes.command.home.other`     | `/home [<owner_name>.<home_name>]`                                                  | Teleport to a user's home, public or private |
+| `huskhomes.command.edithome.other` | `/edithome [<owner_name>.<home_name>] [rename/description/relocate/privacy] [args]` | Edit a user's home                           |
+| `huskhomes.command.edithome.other` | `/delhome [<owner_name>.<home_name>]`                                               | Delete a user's home                         |
+
+## Cooldown, warmup and economy bypasses
+These permissions let you bypass teleportation warmup checks, rtp cooldown checks and economy checks
+| Permission                         | Command                                                                             | Description                                |
+|------------------------------------|-------------------------------------------------------------------------------------|--------------------------------------------|
+| `huskhomes.bypass.teleport_warmup` | `/homelist <player> [page]`                                                         | Bypass timed teleportation warmups&dagger; |
+| `huskhomes.bypass.rtp_cooldown`    | `/home [<owner_name>.<home_name>]`                                                  | Bypass the cooldown on /rtp&ddagger;       |
+| `huskhomes.bypass.economy`         | `/edithome [<owner_name>.<home_name>] [rename/description/relocate/privacy] [args]` | Bypass economy checks                      |
+
+&dagger;This is not effective when the warmup time is set `<= 0` in the config file. 
+
+&ddagger;This is not effective when the rtp cooldown tijme is set `<= 0` in the config file.
+
+## Advanced teleportation
+These permissions allow you to use /tp and /rtp to teleport other players remotely and to coordinates.
+| Permission                         | Command                                     | Description                         |
+|------------------------------------|---------------------------------------------|-------------------------------------|
+| `huskhomes.command.tp.other`       | `/tp [player] <x> <y> <z> [world] [server]` | Teleport a user other than yourself |
+| `huskhomes.command.tp.coordinates` | `/tp [player] <x> <y> <z> [world] [server]` | Teleport to a set of coordinates.   |
+| `huskhomes.command.rtp.other`      | `/rtp [player]`                             | Randomly teleport another player.   |
+
+## /huskhomes command arguments
+These permissions control what arguments of the /huskhomes command a user may use.
+| Permission                           | Command                  | Description                                 |
+|--------------------------------------|--------------------------|---------------------------------------------|
+| `huskhomes.command.huskhomes.help`   | `/huskhomes help [page]` | View a list of HuskHomes commands           |
+| `huskhomes.command.huskhomes.about`  | `/huskhomes [about]`     | View the plugin about menu                  |
+| `huskhomes.command.huskhomes.reload` | `/huskhomes reload`      | Reload the plugin config anod message files |
+| `huskhomes.command.huskhomes.update` | `/huskhomes update`      | Check for updates                           |
+
+## View the disabled command message
+This permission controls whether a player can see if a command is disabled.
+| Permission                           | Command | Description                           |
+|--------------------------------------|---------|---------------------------------------|
+| `huskhomes.disabled_command_message` | `/back` | Use /back to return to where you died |
