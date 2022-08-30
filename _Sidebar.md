@@ -1,17 +1,17 @@
 ## Guides
 * 📚 [[Setup]]
-* [[Redis Support]]
-* [[Translations]]
+* ⛅ [[Redis Support]]
+* 🎏 [[Translations]]
 
 ## Documentation
 * 🖥️ [[Commands]]
 * 🟩 [[Plan Hook]]
 * 🗺️ [[Map Hooks]]
-* [[Economy Hook]]
-* [[Strict Tpahere]]
-* [[Restricted Warps]]
-* [[Global Respawning]]
-* [[Global Spawn]]
+* 💵 [[Economy Hook]]
+* ⚠️ [[Strict Tpahere]]
+* 🚫 [[Restricted Warps]]
+* 🛏️ [[Global Respawning]]
+* 🌎 [[Global Spawn]]
 
 
 ## Links
