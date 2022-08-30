@@ -81,7 +81,7 @@ These permissions control what arguments of the /huskhomes command a user may us
 |--------------------------------------|--------------------------|---------------------------------------------|
 | `huskhomes.command.huskhomes.help`   | `/huskhomes help [page]` | View a list of HuskHomes commands           |
 | `huskhomes.command.huskhomes.about`  | `/huskhomes [about]`     | View the plugin about menu                  |
-| `huskhomes.command.huskhomes.reload` | `/huskhomes reload`      | Reload the plugin config anod message files |
+| `huskhomes.command.huskhomes.reload` | `/huskhomes reload`      | Reload the plugin config and message files |
 | `huskhomes.command.huskhomes.update` | `/huskhomes update`      | Check for updates                           |
 
 ## View the disabled command message
