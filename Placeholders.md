@@ -4,5 +4,7 @@ HuskHomes offers a [PlaceholderAPI](https://github.com/PlaceholderAPI/Placeholde
 
 You can download the expansion using the `/papi ecloud download huskhomes` command, or by downloading the jar file directly off the eCloud and adding it to your PlaceholderAPI expansions folder.
 
+The HuskHomesPlaceholders expansion is also [available on GitHub](https://github.com/WiIIiam278/HuskHomesPlaceholders).
+
 ## List of placeholders
 todo
