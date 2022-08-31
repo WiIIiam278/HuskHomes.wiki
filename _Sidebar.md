@@ -12,7 +12,7 @@
 * 🚫 [[Restricted Warps]]
 * 🛏️ [[Global Respawning]]
 * 🌎 [[Global Spawn]]
-
+* ✍️ [[Placeholders]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskHomes2)
