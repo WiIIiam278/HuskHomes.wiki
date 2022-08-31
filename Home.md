@@ -16,7 +16,7 @@ Welcome to the plugin documentation wiki for HuskHomes v3.x+, the home and telep
 * 🚫 [[Restricted Warps]]
 * 🛏️ [[Global Respawning]]
 * 🌎 [[Global Spawn]]
-
+* ✍️ [[Placeholders]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskHomes2)
