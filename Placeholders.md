@@ -2,5 +2,7 @@
 # PlaceholderAPI support
 HuskHomes offers a [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) expansion, available [via the PAPI eCloud](https://api.extendedclip.com/expansions/huskhomes/), that provides a number of placeholders that return HuskHomes data for players.
 
+You can download the expansion using the `/papi ecloud download huskhomes` command, or by downloading the jar file directly off the eCloud and adding it to your PlaceholderAPI expansions folder.
+
 ## List of placeholders
 todo
