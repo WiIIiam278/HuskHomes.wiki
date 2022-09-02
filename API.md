@@ -71,5 +71,5 @@ softdepend: # Or, use 'depend' here
 
 ### 3. Next Steps
 Now that you've got everything ready, you can start doing stuff with the HuskHomes API!
-- [[API Usage]]
+- [[API Examples]]
 - [[API Events]]
