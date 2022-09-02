@@ -52,7 +52,7 @@ public class HuskHomesAPIHook {
 ```
 
 ## 4. Getting a user's homes
-
+The API provides a number of methods for getting data, including `#getUserHomes(user)` for a user, as well as `getWarps()` and `getPublicHomes()` for public teleport points. Most methods return asynchronously-executing CompletableFutures to ensure the database queries they rely on do not block the main server thread.
 ```java
 public class HuskSyncAPIHook {
 
