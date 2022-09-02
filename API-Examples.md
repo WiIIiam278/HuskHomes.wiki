@@ -51,7 +51,7 @@ public class HuskHomesAPIHook {
 }
 ```
 
-### 4. Getting a user's homes
+## 4. Getting a user's homes
 
 ```java
 public class HuskSyncAPIHook {
