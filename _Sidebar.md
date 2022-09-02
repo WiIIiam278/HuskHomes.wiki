@@ -13,6 +13,9 @@
 * 🛏️ [[Global Respawning]]
 * 🌎 [[Global Spawn]]
 * ✍️ [[Placeholders]]
+* 📦 [[API]]
+  * 📝 [[API Examples]]
+  * ❗ [[API Events]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskHomes2)
