@@ -58,6 +58,7 @@ public class HuskSyncAPIHook {
 
     private final HuskHomesAPI huskHomesAPI;
 
+    // This method prints out a player's homes into console using stdout
     public void printPlayerHomes(UUID uuid) {
         // Use this to adapt an online player to an OnlineUser, which extends User (accepted by getUserHomes).
         // To get the homes of an offline user, use: new User(uuid, username);
