@@ -1,5 +1,5 @@
 [![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
-# API Usage
+# API Examples
 
 HuskHomes provides API for getting `Home`s and `Warp`s, getting `UserData` and information about `User`s, teleporting `OnlineUser`s and letting you provide custom `RandomTeleportEngine`s for extending the /rtp command's functionality.
 
