@@ -8,7 +8,7 @@ This will walk you through installing HuskHomes on either your Spigot server, or
 * (For optional redis support) A Redis database v5.0+
 
 ## Single-server Setup Instructions
-These instructions are for simply installing HuskHomes on a Spigot server.
+These instructions are for simply installing HuskHomes on one Spigot/Paper server.
 
 ### 1. Install the jar
 - Place the plugin jar file in the `/plugins/` directory of your Spigot server.
