@@ -53,14 +53,22 @@ public class HuskHomesAPIHook {
 
 ### 4. Getting a user's homes
 
-```
+```java
 public class HuskSyncAPIHook {
 
     private final HuskHomesAPI huskHomesAPI;
 
-    public List<String> getPlayerHome(UUID uuid) {
-        huskHomesAPI.adapt
-        Player player = Bukkit.getPlayer(uuid);
+    public void printPlayerHomes(UUID uuid) {
+        // Use this to adapt an online player to an OnlineUser, which extends User (accepted by getUserHomes).
+        // To get the homes of an offline user, use: new User(uuid, username);
+        OnlineUser user = huskHomesAPI.adaptUser(Bukkit.getPlayer(uuid));
+        // A lot of HuskHomes' API methods return as futures which execute asynchronously.
+        huskHomesAPI.getUserHomes(user).thenAccept(homeList -> { // Use #thenAccept(data) to run after the future has executed with data
+            for (Home home : homeList) {
+                // The home and warp object both extend SavedPosition, which maps a position object to a name and description
+                System.out.println(home.meta.name); // It's best to use your plugin logger, but this is just an example.
+            }
+        });
     }
 
 }
