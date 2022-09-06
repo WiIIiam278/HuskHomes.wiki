@@ -6,6 +6,7 @@ Welcome to the plugin documentation for HuskHomes v3.x+, the home and teleportat
 * 📚 [[Setup]]
 * ⛅ [[Redis Support]]
 * 🎏 [[Translations]]
+* ⬆️ [[Upgrading from v2]]
 
 ## Documentation
 * 🖥️ [[Commands]]
