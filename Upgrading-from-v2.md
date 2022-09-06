@@ -9,5 +9,6 @@ To upgrade from HuskHomes v2.11.2 to v3.x, please carry out the following steps:
   - Delete `plugins/HuskHomes/config.yml` from each of your other servers.
   - Start each server you deleted config.yml from.
   - Once they have started, stop them again and navigate to the newly generated config.yml file on each server and update it with your database credentials and set the database type to MYSQL from SQLITE. Be sure to enable cross_server mode, too.
+* Update your Permissions plugin groups to make use of the [new permission nodes](https://william278.net/docs/huskhomes/Commands)
 
 That's it! Enjoy HuskHomes v3.x.
