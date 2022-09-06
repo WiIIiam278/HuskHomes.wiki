@@ -2,6 +2,7 @@
 * 📚 [[Setup]]
 * ⛅ [[Redis Support]]
 * 🎏 [[Translations]]
+* ⬆️ [[Upgrading from v2]]
 
 ## Documentation
 * 🖥️ [[Commands]]
