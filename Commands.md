@@ -34,6 +34,12 @@ This page contains a table of HuskSync commands and their required permission no
 
 &dagger;Required permission for basic command execution; some commands require additional permissions for certain functions (See below&hellip;)
 
+## Changing set home, public home & free home limits
+You can modify the maximum number of homes, the allotment of free homes and the number of public homes a user can set through permission nodes.
+* `huskhomes.max_homes.<amount>` — Determines the max number of homes
+* `huskhomes.free_homes.<amount>`— Determines the allotment of free homes
+* `huskhomes.public_homes.<amount>`— Determines the number of public homes
+
 ## Return by death on /back
 This permission controls whether users can return to where they died. Note that return by death must be enabled in the config for this to work.
 | Permission                     | Command | Description                           |
