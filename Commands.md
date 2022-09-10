@@ -36,13 +36,15 @@ This page contains a table of HuskSync commands and their required permission no
 
 ## Changing set home, public home & free home limits
 You can modify the maximum number of homes, the allotment of free homes and the number of public homes a user can set through permission nodes.
-* `huskhomes.max_homes.<amount>` — Determines the max number of homes
-* `huskhomes.free_homes.<amount>`— Determines the allotment of homes the user can set for free&dagger;
-* `huskhomes.max_public_homes.<amount>`— Determines the maximum number of homes a user can make public
+* `huskhomes.max_homes.<amount>` — Determines the max number of homes a user can set
+* `huskhomes.free_homes.<amount>` — Determines the allotment of homes the user can set for free, before they have to pay&dagger;
+* `huskhomes.max_public_homes.<amount>` — Determines the maximum number of homes a user can make public
 
 &dagger;Only effective on servers that make use of the economy hook.
 
 If users have multiple permission nodes (i.e. from being in multiple permission groups), HuskHomes will accept the highest. If you would prefer the nodes to _stack_, you can set the `stack_permission_limits` setting in the plugin config file to `true` (under `general`).
+
+Note that these permission-set values override the values set in the plugin config (`max_homes`, `max_public_homes` under `general` and `free_homes` under `economy`).
 
 ## Return by death on /back
 This permission controls whether users can return to where they died. Note that return by death must be enabled in the config for this to work.
