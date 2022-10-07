@@ -69,11 +69,11 @@ These permissions allow you to use, edit and delete homes that have not been set
 
 ## Cooldown, warmup and economy bypasses
 These permissions let you bypass teleportation warmup checks, rtp cooldown checks and economy checks
-| Permission                         | Command                                                                             | Description                                |
-|------------------------------------|-------------------------------------------------------------------------------------|--------------------------------------------|
-| `huskhomes.bypass.teleport_warmup` | `/homelist <player> [page]`                                                         | Bypass timed teleportation warmups&dagger; |
-| `huskhomes.bypass.rtp_cooldown`    | `/home [<owner_name>.<home_name>]`                                                  | Bypass the cooldown on /rtp&ddagger;       |
-| `huskhomes.bypass.economy`         | `/edithome [<owner_name>.<home_name>] [rename/description/relocate/privacy] [args]` | Bypass economy checks                      |
+| Permission                         | Description                                |
+|------------------------------------|--------------------------------------------|
+| `huskhomes.bypass.teleport_warmup` | Bypass timed teleportation warmups&dagger; |
+| `huskhomes.bypass.rtp_cooldown`    | Bypass the cooldown on /rtp&ddagger;       |
+| `huskhomes.bypass.economy`         | Bypass economy checks                      |
 
 &dagger;This is not effective when the warmup time is set `<= 0` in the config file. 
 
