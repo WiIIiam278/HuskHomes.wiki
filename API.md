@@ -59,7 +59,7 @@ dependencies {
 ### 2. Adding HuskHomes as a dependency
 - Add HuskHomes to your `softdepend` (if you want to optionally use HuskHomes) or `depend` (if your plugin relies on HuskHomes) section in `plugin.yml` of your project.
 
-```yml
+```yaml
 name: MyPlugin
 version: 1.0
 main: net.william278.myplugin.MyPlugin
