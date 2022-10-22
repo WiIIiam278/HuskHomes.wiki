@@ -100,4 +100,4 @@ These permissions control what arguments of the /huskhomes command a user may us
 This permission controls whether a player can see if a command is disabled.
 | Permission                           | Command | Description                           |
 |--------------------------------------|---------|---------------------------------------|
-| `huskhomes.disabled_command_message` | `/back` | Use /back to return to where you died |
+| `huskhomes.disabled_command_message` | -       | View if a command has been disabled   |
