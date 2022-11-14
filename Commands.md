@@ -65,7 +65,7 @@ These permissions allow you to use, edit and delete homes that have not been set
 | `huskhomes.command.home.other`     | `/homelist <player> [page]`                                                         | View a list of a user's homes                |
 | `huskhomes.command.home.other`     | `/home [<owner_name>.<home_name>]`                                                  | Teleport to a user's home, public or private |
 | `huskhomes.command.edithome.other` | `/edithome [<owner_name>.<home_name>] [rename/description/relocate/privacy] [args]` | Edit a user's home                           |
-| `huskhomes.command.edithome.other` | `/delhome [<owner_name>.<home_name>]`                                               | Delete a user's home                         |
+| `huskhomes.command.delhome.other` | `/delhome [<owner_name>.<home_name>]`                                               | Delete a user's home                         |
 
 ## Cooldown, warmup and economy bypasses
 These permissions let you bypass teleportation warmup checks, rtp cooldown checks and economy checks
