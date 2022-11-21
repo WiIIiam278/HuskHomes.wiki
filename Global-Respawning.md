@@ -1,5 +1,3 @@
-# [![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
-# Global (Cross-Server) Respawning
 HuskHomes supports global respawning, an advanced setting for networks of multiple servers that wish for players to have just one bed respawn, rather than per-server bed respawns.
 
 To enable global respawn, your network must first be correctly configured in `cross_server` mode. Then, set `global_respawning` to `true` under the `cross_server` section.

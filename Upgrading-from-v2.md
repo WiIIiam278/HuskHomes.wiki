@@ -1,5 +1,3 @@
-[![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
-# Upgrading from v2
 To upgrade from HuskHomes v2.11.2 to v3.x, please carry out the following steps:
 * Delete the old `HuskHomes-2.x.jar` from your server(s) `plugins` folder(s).
 * Drag in the new HuskHomes v3.x jar file to the folder.

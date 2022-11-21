@@ -1,5 +1,3 @@
-[![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
-# Setup Guide
 This will walk you through installing HuskHomes on either your Spigot server, or proxied network of Spigot servers.
 
 ## Requirements

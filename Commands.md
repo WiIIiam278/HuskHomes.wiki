@@ -1,5 +1,3 @@
-[![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
-# Commands & Permissions
 This page contains a table of HuskSync commands and their required permission nodes, alongside additional permission nodes.
 
 | Command                                                         | Aliases                 | Description                                         | Base Permission&dagger;       |

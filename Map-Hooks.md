@@ -1,5 +1,3 @@
-# [![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
-# Map Hooks
 HuskHomes supports displaying homes and warps as markers on server mapping plugins. Currently, only [Dynmap](https://github.com/webbukkit/dynmap) and [BlueMap](https://github.com/BlueMap-Minecraft/BlueMap) are supported. 
 
 Pl3xMap/SquareMap and the wake of forks left after the original plugin was discontinued are unsupported due to lack of a consistent API for them at the moment. Support for [Pl3xMap v2](https://github.com/BillyGalbreath/Pl3xMap/) is planned for when that API matures.
