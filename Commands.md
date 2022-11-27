@@ -1,4 +1,4 @@
-This page contains a table of HuskSync commands and their required permission nodes, alongside additional permission nodes.
+This page contains a table of HuskHomes commands and their required permission nodes, alongside additional permission nodes.
 
 | Command                                                         | Aliases                 | Description                                         | Base Permission&dagger;       |
 |-----------------------------------------------------------------|-------------------------|-----------------------------------------------------|-------------------------------|
