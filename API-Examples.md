@@ -95,7 +95,7 @@ public class HuskSyncAPIHook {
                         new Server("server"));
 
         // To construct a teleport, get a TeleportBuilder with #teleportBuilder
-        huskHomes.teleportBuilder(user)
+        huskHomesAPI.teleportBuilder(user)
                 .setTarget(position)
                 .toTimedTeleport() // This exposes a future returning the built Timed Teleport object (there's also a method for an instant teleport)
                 .thenAccept(TimedTeleport::execute); // When the teleport has been resolved, use #execute to have it run
