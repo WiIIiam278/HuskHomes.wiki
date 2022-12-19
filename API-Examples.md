@@ -2,7 +2,8 @@ HuskHomes provides API for getting `Home`s and `Warp`s, getting `UserData` and i
 
 This is a work-in-progress. If you'd like to help edit this page, give me a ping on Discord (William).
 
-## 1. Creating a class to interface with the API
+## Project setup
+### Creating a class to interface with the API
 - Unless your plugin completely relies on HuskHomes, you shouldn't put HuskHomes API calls into your main class, otherwise if HuskHomes is not installed you'll encounter `ClassNotFoundException`s
 
 ```java
@@ -14,7 +15,7 @@ public class HuskHomesAPIHook {
 
 }
 ```
-## 2. Checking if HuskHomes is present and creating the hook
+### Checking if HuskHomes is present and creating the hook
 - Check to make sure the HuskHomes plugin is present before instantiating the API hook class
 
 ```java
@@ -31,7 +32,7 @@ public class MyPlugin extends JavaPlugin {
 }
 ```
 
-## 3. Getting an instance of the API
+### Getting an instance of the API
 - You can now get the API instance by calling `HuskHomesAPI#getInstance()`
 
 ```java
@@ -48,8 +49,10 @@ public class HuskHomesAPIHook {
 }
 ```
 
-## 4. Getting a user's homes
+## Doing stuff with the API
 The API provides a number of methods for getting data, including `#getUserHomes(user)` for a user, as well as `getWarps()` and `getPublicHomes()` for public teleport points. Most methods return asynchronously-executing CompletableFutures to ensure the database queries they rely on do not block the main server thread.
+
+### Getting a player's homes
 ```java
 public class HuskSyncAPIHook {
 
@@ -67,6 +70,35 @@ public class HuskSyncAPIHook {
                 System.out.println(home.meta.name); // It's best to use your plugin logger, but this is just an example.
             }
         });
+    }
+
+}
+```
+
+### Teleporting a player
+HuskHomes' teleport API is particularly useful if you want to teleport people cross server.
+```java
+public class HuskSyncAPIHook {
+
+    private final HuskHomesAPI huskHomesAPI;
+
+    // This teleports a player to 128, 64, 128 on the server "server"
+    public void teleportPlayer(Player player) {
+        // Use this to adapt an online player to an OnlineUser, which extends User (accepted by getUserHomes).
+        OnlineUser user = huskHomesAPI.adaptUser(player);
+
+        // The TeleportBuilder accepts a class that (extends/is a) Position. This can be a Home, Warp or constructed Position.
+        // --> Note that the World object needs the name and UID of the world.
+        // --> The UID will be used if the world can't be found by name. You can just pass it a random UUID if you don't have it.
+        Position position = new Position(128, 64, 128, -90, 0,
+                        new World("world", UUID.randomUUID()),
+                        new Server("server"));
+
+        // To construct a teleport, get a TeleportBuilder with #teleportBuilder
+        huskHomes.teleportBuilder(user)
+                .setTarget(position)
+                .toTimedTeleport() // This exposes a future returning the built Timed Teleport object (there's also a method for an instant teleport)
+                .thenAccept(TimedTeleport::execute); // When the teleport has been resolved, use #execute to have it run
     }
 
 }
