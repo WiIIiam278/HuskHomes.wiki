@@ -1,5 +1,7 @@
 **HuskHomesGUI** is an add-on for HuskHomes that lets you view and edit homes through a GUI (chest-style) menu, rather than the chat menus.
 
+![image](https://user-images.githubusercontent.com/31187453/216150666-aab981ba-3d44-471b-9e54-72dd5034bbee.png)
+
 You can download it from [Spigot](https://www.spigotmc.org/resources/huskhomesgui.91059/), [Polymart](https://polymart.org/resource/huskhomesgui.928) and [Modrinth](https://modrinth.com/plugin/huskhomesgui) and view the [source code here](https://github.com/WiIIiam278/HuskHomesGUI).
 
 ## Setup
