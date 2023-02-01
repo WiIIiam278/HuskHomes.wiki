@@ -17,6 +17,7 @@ Welcome to the plugin documentation for HuskHomes v3.x+, the home and teleportat
 * 🛏️ [[Global Respawning]]
 * 🌎 [[Global Spawn]]
 * ✍️ [[Placeholders]]
+* ⭐ [[GUI]]
 * 📦 [[API]]
   * 📝 [[API Examples]]
   * ❗ [[API Events]]
