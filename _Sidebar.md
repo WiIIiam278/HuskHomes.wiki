@@ -14,6 +14,7 @@
 * 🛏️ [[Global Respawning]]
 * 🌎 [[Global Spawn]]
 * ✍️ [[Placeholders]]
+* ⭐ [[GUI]]
 * 📦 [[API]]
   * 📝 [[API Examples]]
   * ❗ [[API Events]]
