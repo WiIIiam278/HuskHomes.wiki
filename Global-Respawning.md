@@ -2,7 +2,7 @@ HuskHomes supports global respawning, an advanced setting for networks of multip
 
 To enable global respawn, your network must first be correctly configured in `cross_server` mode. Then, set `global_respawning` to `true` under the `cross_server` section.
 
-Note this feature does not work with the Global Spawn feature.
+Note this feature does not work with the [[Global Spawn]] feature.
 
 ## How it works
 * When a player interacts with a bed or respawn anchor, HuskHomes will update the user's global respawn position to match their respawn position on that server.
