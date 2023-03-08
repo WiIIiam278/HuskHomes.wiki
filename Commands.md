@@ -4,14 +4,14 @@ This page contains a table of HuskHomes commands and their required permission n
 |-----------------------------------------------------------------|-------------------------|-----------------------------------------------------|-------------------------------|
 | `/home <name>`                                                  |                         | Teleport to a home                                  | `huskhomes.command.home`      |
 | `/sethome <name>`                                               |                         | Set a new home with given name                      | `huskhomes.command.sethome`   |
-| `/homelist [page]`                                              | `/homes`                | Get a list of your homes                            | `huskhomes.command.home`      |
+| `/homelist [page]`                                              | `/homes`                | Get a list of your homes                            | `huskhomes.command.homelist`  |
 | `/delhome <name>`                                               |                         | Delete a home you previously set                    | `huskhomes.command.delhome`   |
 | `/edithome <name> [rename/description/relocate/privacy] [args]` |                         | Edit one of your homes                              | `huskhomes.command.edithome`  |
 | `/publichome [<owner_name.home_name>]`                          | `/phome`                | Teleport to a public home                           | `huskhomes.command.phome`     |
 | `/publichomelist [page]`                                        | `/phomelist`, `/phomes` | View the list of public homes                       | `huskhomes.command.phome`     |
 | `/warp <name>`                                                  |                         | Teleport to a warp                                  | `huskhomes.command.warp`      |
 | `/setwarp <name>`                                               |                         | Set a new warp with given name                      | `huskhomes.command.setwarp`   |
-| `/warplist [page]`                                              | `/warps`                | View the list of warps                              | `huskhomes.command.warp`      |
+| `/warplist [page]`                                              | `/warps`                | View the list of warps                              | `huskhomes.command.warplist`  |
 | `/delwarp <name>`                                               |                         | Delete a warp                                       | `huskhomes.command.delwarp`   |
 | `/editwarp <name> [rename/description/relocate] [args]`         |                         | Edit a warp                                         | `huskhomes.command.editwarp`  |
 | `/tp <target> [destination]`                                    | `/tpo`                  | Teleport to another player or location              | `huskhomes.command.tp`        |
