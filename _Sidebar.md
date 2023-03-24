@@ -1,11 +1,12 @@
 ## Guides
 * 📚 [[Setup]]
-* ⛅ [[Redis Support]]
-* 🎏 [[Translations]]
-* ⬆️ [[Upgrading from v2]]
+* 📦 [[Legacy Migration]] (''v2 → v3'')
+* 📄 [[Config Files]]
+* 📝 [[Translations]]
 
 ## Documentation
 * 🖥️ [[Commands]]
+* ⛅ [[Redis Support]]
 * 🟩 [[Plan Hook]]
 * 🗺️ [[Map Hooks]]
 * 💵 [[Economy Hook]]
@@ -14,9 +15,9 @@
 * 🛏️ [[Global Respawning]]
 * 🌎 [[Global Spawn]]
 * ✍️ [[Placeholders]]
-* ⭐ [[GUI]]
+* ⭐ [[GUI Add-on]]
 * 📦 [[API]]
-  * 📝 [[API Examples]]
+  * 💡 [[API Examples]]
   * ❗ [[API Events]]
 
 ## Links
