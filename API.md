@@ -1,21 +1,21 @@
-[![HuskHomes banner](https://raw.githubusercontent.com/WiIIiam278/HuskHomes2/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskHomes2)
-# HuskHomes API v3
-[![JitPack API](https://img.shields.io/jitpack/version/net.william278/HuskHomes2?color=%2300fb9a&label=api&logo=gradle)](https://jitpack.io/#net.william278/HuskHomes2)
+![HuskHomes CI](https://jitpack.io/v/WiIIiam278/HuskHomes2.svg)
 
-The API is distributed via [JitPack](https://jitpack.io/#net.william278/HuskHomes2). Please note that HuskHomes API v1 and v2 are not compatible.
+The HuskHomes API provides methods for getting, editing and updating user homes and warps, as well as functionality for building and executing (cross-server) teleports.
+
+The API is distributed via [JitPack](https://jitpack.io/#net.william278/HuskHomes2). Please note that HuskHomes API v1, v2 and v3 are not compatible.
 (Some) javadocs are also available to view on Jitpack [here](https://javadoc.jitpack.io/net/william278/HuskHomes2/latest/javadoc/).
 
 ## Table of contents
 1. Adding the API to your project
 2. Adding HuskHomes as a dependency
-3. Next Steps
+3. Next steps
 
 ## API Introduction
 ### 1.1 Setup with Maven
 <details>
 <summary>Maven setup information</summary>
 
-- Add the repository to your `pom.xml` as per below.
+Add the repository to your `pom.xml` as per below.
 ```xml
 <repositories>
     <repository>
@@ -24,7 +24,7 @@ The API is distributed via [JitPack](https://jitpack.io/#net.william278/HuskHome
     </repository>
 </repositories>
 ```
-- Add the dependency to your `pom.xml` as per below. Replace `version` with the latest version of HuskHomes.
+Add the dependency to your `pom.xml` as per below. Replace `version` with the latest version of HuskHomes (without the v): ![Latest version](https://img.shields.io/github/v/tag/WiIIiam278/HuskHomes2?color=%23282828&label=%20&style=flat-square)
 ```xml
 <dependency>
     <groupId>net.william278</groupId>
@@ -39,7 +39,7 @@ The API is distributed via [JitPack](https://jitpack.io/#net.william278/HuskHome
 <details>
 <summary>Gradle setup information</summary>
 
-- Add the dependency like so to your `build.gradle`:
+Add the dependency like so to your `build.gradle`:
 ```groovy
 allprojects {
 	repositories {
@@ -47,7 +47,7 @@ allprojects {
 	}
 }
 ```
-- Add the dependency as per below. Replace `version` with the latest version of HuskHomes.
+Add the dependency as per below. Replace `version` with the latest version of HuskHomes (without the v): ![Latest version](https://img.shields.io/github/v/tag/WiIIiam278/HuskHomes2?color=%23282828&label=%20&style=flat-square)
 
 ```groovy
 dependencies {
@@ -57,7 +57,7 @@ dependencies {
 </details>
 
 ### 2. Adding HuskHomes as a dependency
-- Add HuskHomes to your `softdepend` (if you want to optionally use HuskHomes) or `depend` (if your plugin relies on HuskHomes) section in `plugin.yml` of your project.
+Add HuskHomes to your `softdepend` (if you want to optionally use HuskHomes) or `depend` (if your plugin relies on HuskHomes) section in `plugin.yml` of your project.
 
 ```yaml
 name: MyPlugin
@@ -69,7 +69,7 @@ softdepend: # Or, use 'depend' here
   - HuskHomes
 ```
 
-### 3. Next Steps
+### 3. Next steps
 Now that you've got everything ready, you can start doing stuff with the HuskHomes API!
 - [[API Examples]]
 - [[API Events]]

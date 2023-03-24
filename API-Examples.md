@@ -1,10 +1,19 @@
-HuskHomes provides API for getting `Home`s and `Warp`s, getting `UserData` and information about `User`s, teleporting `OnlineUser`s and letting you provide custom `RandomTeleportEngine`s for extending the /rtp command's functionality.
+The HuskHomes API provides methods and classes for:
+* getting, creating and updating `Home`s and `Warp`s
+* getting information about `SavedUser` data
+* building and executing `Teleport`s, including cross-server teleports
+* provide custom `RandomTeleportEngine`s for extending the `/rtp` command's functionality.
 
-This is a work-in-progress. If you'd like to help edit this page, give me a ping on Discord (William).
+In addition, [[API Events]] are available for handling when certain actions take place.
+
+This page will walk you through some of these. Note that this documentation is *incomplete*; if you'd like to help improve it, get in touch on our Discord.
 
 ## Project setup
 ### Creating a class to interface with the API
 - Unless your plugin completely relies on HuskHomes, you shouldn't put HuskHomes API calls into your main class, otherwise if HuskHomes is not installed you'll encounter `ClassNotFoundException`s
+
+<details>
+<summary>Creating a hook class</summary>
 
 ```java
 public class HuskHomesAPIHook {
@@ -15,25 +24,34 @@ public class HuskHomesAPIHook {
 
 }
 ```
+</details>
+
 ### Checking if HuskHomes is present and creating the hook
 - Check to make sure the HuskHomes plugin is present before instantiating the API hook class
+
+<details>
+<summary>Instantiating your hook</summary>
 
 ```java
 public class MyPlugin extends JavaPlugin {
 
-    public HuskHomesAPIHook huskHomesAPIHook;
+    public HuskHomesAPIHook huskHomesHook;
 
     @Override
     public void onEnable() {
         if (Bukkit.getPluginManager().getPlugin("HuskHomes") != null) {
-            this.huskHomesAPIHook = new HuskHomesAPIHook();
+            this.huskHomesHook = new HuskHomesAPIHook();
         }
     }
 }
 ```
+</details>
 
 ### Getting an instance of the API
 - You can now get the API instance by calling `HuskHomesAPI#getInstance()`
+
+<details>
+<summary>Getting an API instance</summary>
 
 ```java
 import net.william278.huskhomes.api.HuskHomesAPI;
@@ -48,11 +66,19 @@ public class HuskHomesAPIHook {
 
 }
 ```
+</details>
 
-## Doing stuff with the API
-The API provides a number of methods for getting data, including `#getUserHomes(user)` for a user, as well as `getWarps()` and `getPublicHomes()` for public teleport points. Most methods return asynchronously-executing CompletableFutures to ensure the database queries they rely on do not block the main server thread.
+### The CompletableFuture
+A number of methods from the HuskHomesAPI return asynchronously-executing [CompletableFutures](https://www.baeldung.com/java-completablefuture) to ensure the database queries they rely on do not block the main server thread. When a future has finished executing, you can accept the result through a `#thenAccept()`. 
 
-### Getting a player's homes
+You should never call `#join()` on futures returned from the HuskHomesAPI as futures are processed on server asynchronous tasks.
+
+## Getting a player's homes
+To get a list of a player's homes, you can call
+
+<details>
+<summary>Printing a home list to console</summary>
+
 ```java
 public class HuskSyncAPIHook {
 
@@ -61,7 +87,7 @@ public class HuskSyncAPIHook {
     // This method prints out a player's homes into console using stdout
     public void printPlayerHomes(UUID uuid) {
         // Use this to adapt an online player to an OnlineUser, which extends User (accepted by getUserHomes).
-        // To get the homes of an offline user, use: new User(uuid, username);
+        // To get the homes of an offline user, use: User.of(uuid, username);
         OnlineUser user = huskHomesAPI.adaptUser(Bukkit.getPlayer(uuid));
         // A lot of HuskHomes' API methods return as futures which execute asynchronously.
         huskHomesAPI.getUserHomes(user).thenAccept(homeList -> { // Use #thenAccept(data) to run after the future has executed with data
@@ -74,9 +100,14 @@ public class HuskSyncAPIHook {
 
 }
 ```
+</details>
 
-### Teleporting a player
-HuskHomes' teleport API is particularly useful if you want to teleport people cross server.
+## Creating Teleports
+The API provides a method for getting a `TeleportBuilder`, which can be used to build a `Teleport` (with toTeleport) or `TimedTeleport` (with toTimedTeleport; a teleport that requires the user to stand still for a period of time first). Teleports can be cross-server.
+
+<details>
+<summary>Building a teleport</summary>
+
 ```java
 public class HuskSyncAPIHook {
 
@@ -85,21 +116,28 @@ public class HuskSyncAPIHook {
     // This teleports a player to 128, 64, 128 on the server "server"
     public void teleportPlayer(Player player) {
         // Use this to adapt an online player to an OnlineUser, which extends User (accepted by getUserHomes).
-        OnlineUser user = huskHomesAPI.adaptUser(player);
+        OnlineUser onlineUser = huskHomesAPI.adaptUser(player);
 
         // The TeleportBuilder accepts a class that (extends/is a) Position. This can be a Home, Warp or constructed Position.
         // --> Note that the World object needs the name and UID of the world.
         // --> The UID will be used if the world can't be found by name. You can just pass it a random UUID if you don't have it.
-        Position position = new Position(128, 64, 128, -90, 0,
-                        new World("world", UUID.randomUUID()),
-                        new Server("server"));
+        Position position Position.at(
+            128, 64, 128,
+            World.from("world", UUID.randomUUID()), "server"
+        );
 
         // To construct a teleport, get a TeleportBuilder with #teleportBuilder
-        huskHomesAPI.teleportBuilder(user)
-                .setTarget(position)
-                .toTimedTeleport() // This exposes a future returning the built Timed Teleport object (there's also a method for an instant teleport)
-                .thenAccept(TimedTeleport::execute); // When the teleport has been resolved, use #execute to have it run
+        try {
+            huskHomesAPI.teleportBuilder()
+                .teleporter(onlineUser) // The person being teleported
+                .target(position) // The target position
+                .toTimedTeleport()
+                .execute(); // #execute() can throw a TeleportationException
+        } catch(TeleportationException e) {
+            e.printStackTrace();
+        }
     }
 
 }
 ```
+</details>
