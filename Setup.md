@@ -16,6 +16,8 @@ These instructions are for simply installing HuskHomes on one Spigot server.
 ### 3. Turn on your server
 - Start your server again and enjoy HuskHomes!
 
+-----
+
 ## Multi-server Setup Instructions
 These instructions are for installing HuskHomes on multiple Spigot servers and having them network together. A MySQL database (v8.0+) is required.
 
