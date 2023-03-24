@@ -3,7 +3,7 @@ Welcome to the plugin documentation for HuskHomes v3.x+, the home and teleportat
 
 ## Guides
 * 📚 [[Setup]]
-* 📦 [[Legacy Migration]] (''v2 → v3'')
+* 📦 [[Legacy Migration]] (*v2 → v3*)
 * 📄 [[Config Files]]
 * 📝 [[Translations]]
 
