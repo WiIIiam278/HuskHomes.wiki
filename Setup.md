@@ -3,7 +3,7 @@ This will walk you through installing HuskHomes on either your Spigot server, or
 ## Requirements
 * A Spigot-based Minecraft server (1.16.5 or higher, Java 16+)
 * (For proxy network support) A proxy server (Velocity, BungeeCord) and MySQL (v8.0+) database
-* (For optional redis support) A Redis database (v5.0+)
+* (For optional [[Redis support]]) A Redis database (v5.0+)
 
 ## Single-server Setup Instructions
 These instructions are for simply installing HuskHomes on one Spigot server.
@@ -41,5 +41,6 @@ These instructions are for installing HuskHomes on multiple Spigot servers and h
 
 ## Next steps
 * [Commands & Permissions](Commands)
-* [[Translations]]
 * [[Config Files]]
+* [[Redis Support]]
+* [[Translations]]
