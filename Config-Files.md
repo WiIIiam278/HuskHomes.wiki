@@ -110,7 +110,7 @@ map_hook:
 # Disabled commands (e.g. ['/home', '/warp'] to disable /home and /warp)
 disabled_commands: []
 ```
-</summary>
+</details>
 
 <details>
 <summary>server.yml</summary>
