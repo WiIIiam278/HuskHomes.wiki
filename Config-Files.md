@@ -116,17 +116,17 @@ disabled_commands: []
 <details>
 <summary>spawn.yml</summary>
 
-You should self-generate this file with /setspawn
+You should generate this file in-game with the `/setspawn` command.
 ```yaml
 # ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 # ┃ Server /spawn location cache ┃
 # ┃ Edit in-game using /setspawn ┃
 # ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-x: 0
-y: 64
-z: 0
-yaw: 180
-pitch: 0
+x: 0.0
+y: 64.0
+z: 0.0
+yaw: 180.0
+pitch: 0.0
 world_name: world
 world_uuid: 00000000-0000-0000-0000-000000000000
 ```
