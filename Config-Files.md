@@ -4,6 +4,7 @@ This page contains the configuration structure for HuskHomes.
 📁 `plugins/HuskHomes/`
   - 📄 `config.yml`: General plugin configuration
   - 📄 `server.yml`: (Cross-server setups only) Server ID configuration
+  -    `spawn.yml`: Local saved server spawn position. Use /setspawn to generate this file
   - 📄 `messages-xx-xx.yml`: Plugin locales, formatted in MineDown (see [[Translations]])
 
 ## Example files
@@ -109,6 +110,25 @@ map_hook:
   show_warps: true
 # Disabled commands (e.g. ['/home', '/warp'] to disable /home and /warp)
 disabled_commands: []
+```
+</details>
+
+<details>
+<summary>spawn.yml</summary>
+
+You should self-generate this file with /setspawn
+```yaml
+# ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+# ┃ Server /spawn location cache ┃
+# ┃ Edit in-game using /setspawn ┃
+# ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+x: 0
+y: 64
+z: 0
+yaw: 180
+pitch: 0
+world_name: world
+world_uuid: 00000000-0000-0000-0000-000000000000
 ```
 </details>
 
