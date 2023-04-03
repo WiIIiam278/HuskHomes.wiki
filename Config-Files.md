@@ -67,6 +67,7 @@ general:
     teleportation_cancelled: entity.item.break
     teleportation_warmup: block.note_block.banjo
     teleportation_complete: entity.enderman.teleport
+    teleport_request_received: entity.experience_orb.pickup
   brigadier_tab_completion: true
 cross_server:
   # Enable teleporting across proxied servers. Requires MySQL
