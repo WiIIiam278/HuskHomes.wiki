@@ -68,9 +68,9 @@ These permissions let you bypass teleportation warmup checks, rtp cooldown check
 | `huskhomes.bypass_economy_checks`  | Bypass economy checks                      |
 | `huskhomes.rtp.bypass_cooldown`    | Bypass the cooldown on /rtp&ddagger;       |
 
-&dagger;This is not effective when the warmup time is set `<= 0` in the config file. 
+&dagger;This is not effective when the teleport warmup time is set `<= 0` in the config file. 
 
-&ddagger;This is not effective when the rtp cooldown tijme is set `<= 0` in the config file.
+&ddagger;This is not effective when the /rtp cooldown time is set `<= 0` in the config file.
 
 ## Advanced teleportation
 These permissions allow you to use /tp and /rtp to teleport other players remotely and to coordinates.
