@@ -1,5 +1,23 @@
 This page contains a table of HuskHomes commands and their required permission nodes, alongside additional permission nodes.
 
+## How to use permissions
+To use permissions, you need a permission management plugin. [LuckPerms](https://luckperms.net) is the standard, stable and recommended permissions plugin, and works on Spigot, Fabric and Sponge servers. Follow the LuckPerms setup guide to get started. You can then use the `/lp editor` to assign the permissions detailed on this page to groups. A lot of HuskHomes' permissions are enabled for default users ([see below](#without-a-permissions-plugin)). You can set permissions to "false" to revoke a node from a group.
+
+### Without a permissions plugin
+All commands have default operator level access grants to let you use them without a permissions plugin. The following commands require operator (`/op <name>`):
+* /tp
+* /tphere
+* /tpaall
+* /tpall
+* /setspawn
+* /setwarp
+* /delwarp
+* /editwarp
+* /tpoffline
+
+All other commands (but _not all sub-commands_) may be used by players by default. If you'd like to disable a command, add it to the `disabled_commands` section of your config file (e.g. `disabled_commands: [ '/home' ]`)
+
+## Table of Commands
 | Command                                                         | Aliases                      | Description                                         | Base Permission&dagger;       |
 |-----------------------------------------------------------------|------------------------------|-----------------------------------------------------|-------------------------------|
 | `/home <name>`                                                  |                              | Teleport to a home                                  | `huskhomes.command.home`      |
@@ -32,7 +50,8 @@ This page contains a table of HuskHomes commands and their required permission n
 
 &dagger;Required permission for basic command execution; some commands require additional permissions for certain functions (See below&hellip;)
 
-## Changing set home, public home & free home limits
+## Other Permissions
+### Changing set home, public home & free home limits
 You can modify the maximum number of homes, the allotment of free homes and the number of public homes a user can set through permission nodes.
 * `huskhomes.max_homes.<amount>` — Determines the max number of homes a user can set
 * `huskhomes.free_homes.<amount>` — Determines the allotment of homes the user can set for free, before they have to pay&dagger;
@@ -44,13 +63,13 @@ If users have multiple permission nodes (i.e. from being in multiple permission 
 
 Note that these permission-set values override the values set in the plugin config (`max_homes`, `max_public_homes` under `general` and `free_homes` under `economy`).
 
-## Return by death on /back
+### Return by death on /back
 This permission controls whether users can return to where they died. Note that return by death must be enabled in the config for this to work.
 | Permission                     | Command | Description                           |
 |--------------------------------|---------|---------------------------------------|
 | `huskhomes.command.back.death` | `/back` | Use /back to return to where you died |
 
-## Home privacy
+### Home privacy
 These permissions allow you to make a home public/private (toggling its privacy). There are also permissions that let you use, edit and delete homes that have not been set publicly.
 | Permission                           | Command                                                                             | Description                                  |
 |--------------------------------------|-------------------------------------------------------------------------------------|----------------------------------------------|
@@ -60,7 +79,7 @@ These permissions allow you to make a home public/private (toggling its privacy)
 | `huskhomes.command.edithome.other`   | `/edithome [<owner_name>.<home_name>] [rename/description/relocate/privacy] [args]` | Edit a user's home                           |
 | `huskhomes.command.delhome.other`    | `/delhome [<owner_name>.<home_name>]`                                               | Delete a user's home                         |
 
-## Cooldown, warmup and economy bypasses
+### Cooldown, warmup and economy bypasses
 These permissions let you bypass teleportation warmup checks, rtp cooldown checks and economy checks
 | Permission                         | Description                                |
 |------------------------------------|--------------------------------------------|
@@ -72,7 +91,7 @@ These permissions let you bypass teleportation warmup checks, rtp cooldown check
 
 &ddagger;This is not effective when the /rtp cooldown time is set `<= 0` in the config file.
 
-## Advanced teleportation
+### Advanced teleportation
 These permissions allow you to use /tp and /rtp to teleport other players remotely and to coordinates.
 | Permission                         | Command                                     | Description                         |
 |------------------------------------|---------------------------------------------|-------------------------------------|
@@ -82,7 +101,7 @@ These permissions allow you to use /tp and /rtp to teleport other players remote
 | `huskhomes.command.spawn.other`    | `/spawn [player]`                           | Teleport another player to spawn.   |
 | `huskhomes.command.warp.other`     | `/warp [name] [player]`                     | Teleport another player to a warp.  |
 
-## /huskhomes command arguments
+### /huskhomes command arguments
 These permissions control what arguments of the /huskhomes command a user may use.
 | Permission                           | Command                  | Description                                |
 |--------------------------------------|--------------------------|--------------------------------------------|
