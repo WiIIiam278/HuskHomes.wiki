@@ -15,9 +15,20 @@ All commands have default operator level access grants to let you use them witho
 * /editwarp
 * /tpoffline
 
-All other commands (but _not all sub-commands_) may be used by players by default. If you'd like to disable a command, add it to the `disabled_commands` section of your config file (e.g. `disabled_commands: [ '/home' ]`)
+All other commands (but _not all sub-commands_) may be used by players by default; you can disable them outright to prevent players from using them, or install a permissions plugin if you'd like finer control (_recommended_).
 
-## Table of Commands
+## Disabling Commands
+If you'd like to disable a command, add it to the `disabled_commands` section of your config file as per below:
+<details>
+<summary>Disabling a command in config.yml</summary>
+```yaml
+# Disabled commands (e.g. ['/home', '/warp'] to disable /home and /warp)
+disabled_commands: [ '/rtp' ]
+```
+
+</details>
+
+## Commands & Permissions Table
 | Command                                                         | Aliases                      | Description                                         | Base Permission&dagger;       |
 |-----------------------------------------------------------------|------------------------------|-----------------------------------------------------|-------------------------------|
 | `/home <name>`                                                  |                              | Teleport to a home                                  | `huskhomes.command.home`      |
