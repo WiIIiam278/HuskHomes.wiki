@@ -3,9 +3,10 @@
 * 📦 [[Legacy Migration]] (*v2 → v3*)
 * 📄 [[Config Files]]
 * 📝 [[Translations]]
+* ⛔ [[Managing Access]]
+* 🖥️ [[Commands]]
 
 ## Documentation
-* 🖥️ [[Commands]]
 * ⛅ [[Redis Support]]
 * 🟩 [[Plan Hook]]
 * 🗺️ [[Map Hooks]]
