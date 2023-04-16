@@ -1,31 +1,4 @@
-## Managing Access
-To use permissions, you need a permission management plugin. [LuckPerms](https://luckperms.net) is the standard, stable and recommended permissions plugin, and works on Spigot, Fabric and Sponge servers. Follow the LuckPerms setup guide to get started. You can then use the `/lp editor` to assign the permissions detailed on this page to groups. A lot of HuskHomes' permissions are enabled for default users ([see below](#without-a-permissions-plugin)). You can set permissions to "false" to revoke a node from a group.
-
-### Without a permissions plugin
-All commands have default operator level access grants to let you use them without a permissions plugin. The following commands require operator (`/op <name>`):
-* /tp
-* /tphere
-* /tpaall
-* /tpall
-* /setspawn
-* /setwarp
-* /delwarp
-* /editwarp
-* /tpoffline
-
-All other commands (but _not all sub-commands_) may be used by players by default; you can disable them outright to prevent players from using them, or install a permissions plugin if you'd like finer control (_recommended_).
-
-## Disabling Commands
-If you'd like to disable a command, add it to the `disabled_commands` section of your config file as detailed below. Note that on servers running Paper for versions earlier than Minecraft 1.19.4, or servers just running plain Spigot instead of Paper (not recommended&mdash;please upgrade to Paper!), disabled commands will still be _registered_ but a disabled command message will appear. On servers running Paper for Minecraft 1.19.4+, HuskHomes will be registered as a Paper Plugin (and will appear as such in the `/plugins` menu) and disabled commands will not be registered at all.
-
-<details>
-<summary>Disabling a command in config.yml</summary>
-
-```yaml
-# Disabled commands (e.g. ['/home', '/warp'] to disable /home and /warp)
-disabled_commands: [ '/rtp' ]
-```
-</details>
+HuskHomes provides a range of commands for you to use. This page will detail the permissions for each command to [let you manage access](managing-access) to the plugin's different features.
 
 ## Commands & Permissions Table
 This is a table of HuskHomes' commands and their required permission nodes. Additional permissions provided by the plugin to control other variables are detailed further below!
@@ -61,6 +34,18 @@ This is a table of HuskHomes' commands and their required permission nodes. Addi
 | `/huskhomes [about/help/reload/update]`                         |                              | View plugin information & reload configs            | `huskhomes.command.huskhomes` |
 
 &dagger;Required permission for basic command execution; some commands require additional permissions for certain functions (See below&hellip;)
+
+## Disabling Commands
+If you'd like to disable a command, add it to the `disabled_commands` section of your config file as detailed below. Note that on servers running Paper for versions earlier than Minecraft 1.19.4, or servers just running plain Spigot instead of Paper (not recommended&mdash;please upgrade to Paper!), disabled commands will still be _registered_ but a disabled command message will appear. On servers running Paper for Minecraft 1.19.4+, HuskHomes will be registered as a Paper Plugin (and will appear as such in the `/plugins` menu) and disabled commands will not be registered at all.
+
+<details>
+<summary>Disabling a command in config.yml</summary>
+
+```yaml
+# Disabled commands (e.g. ['/home', '/warp'] to disable /home and /warp)
+disabled_commands: [ '/rtp' ]
+```
+</details>
 
 ## Other Permissions
 ### Changing set home, public home & free home limits
