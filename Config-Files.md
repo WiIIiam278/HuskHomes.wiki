@@ -136,7 +136,7 @@ world_uuid: 00000000-0000-0000-0000-000000000000
 <details>
 <summary>server.yml</summary>
 
-This file is only present if your server uses cross-server mode to run HuskTowns on a proxy network.
+This file is only present if your server uses cross-server mode to run HuskHomes on a proxy network.
 ```yaml
 # ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 # ┃  HuskHomes Server ID config  ┃
