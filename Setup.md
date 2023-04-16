@@ -5,6 +5,12 @@ This will walk you through installing HuskHomes on your Spigot, Fabric or Sponge
 * (For proxy network support) A proxy server (Velocity, BungeeCord) and MySQL (v8.0+) database
 * (For optional [[Redis support]]) A Redis database (v5.0+)
 
+## Download HuskHomes for your server
+Download the correct jar file for your server from the [latest release page](https://github.com/WiIIiam278/HuskHomes2/releases/latest):
+* the `HuskHomes-Plugin` jar for Spigot servers
+* the HuskHomes-Fabric jar for Fabric servers
+* or the `HuskHomes-Sponge` jar for Sponge servers
+
 ## Single-server Setup Instructions
 These instructions are for simply installing HuskHomes on one Spigot, Fabric or Sponge server.
 
