@@ -71,7 +71,7 @@ public class HuskHomesAPIHook {
 ### The CompletableFuture
 A number of methods from the HuskHomesAPI return asynchronously-executing [CompletableFutures](https://www.baeldung.com/java-completablefuture) to ensure the database queries they rely on do not block the main server thread. When a future has finished executing, you can accept the result through a `#thenAccept()`. 
 
-You should never call `#join()` on futures returned from the HuskHomesAPI as futures are processed on server asynchronous tasks.
+You should never call `#join()` on futures returned from the HuskHomesAPI as futures are processed on server asynchronous tasks, which could lead to thread deadlock and crash your server if you attempt to lock the main thread to process them.
 
 ## Getting a player's homes
 To get a list of a player's homes, you can call
