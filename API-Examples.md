@@ -121,7 +121,7 @@ public class HuskSyncAPIHook {
         // The TeleportBuilder accepts a class that (extends/is a) Position. This can be a Home, Warp or constructed Position.
         // --> Note that the World object needs the name and UID of the world.
         // --> The UID will be used if the world can't be found by name. You can just pass it a random UUID if you don't have it.
-        Position position Position.at(
+        Position position = Position.at(
             128, 64, 128,
             World.from("world", UUID.randomUUID()), "server"
         );
