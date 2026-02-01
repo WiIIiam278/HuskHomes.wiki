@@ -1,7 +1,8 @@
 HuskHomes stores player data, homes, warps, and teleports in a database of your choosing. For cross-server setups, you'll need to configure a MySQL or MariaDB database to allow homes to be accessed globally.
 
 ## Database types
-> **Warning:** There is currently no automatic way of migrating between _database_ types. Changing the database type will cause data to be lost.
+
+> **Warning:** There is currently no automatic way of migrating between *database* types. Changing the database type will cause data to be lost.
 
 | Type         | File or Server | Description                                                                 | Supports cross-server |
 |:-------------|----------------|:----------------------------------------------------------------------------|:---------------------:|
@@ -12,9 +13,11 @@ HuskHomes stores player data, homes, warps, and teleports in a database of your 
 | `POSTGRESQL` | Server         | A database hosted on a PostgreSQL server.                                   |           ✅           |
 
 ### Cross-server
+
 If you are using HuskHomes on a cross-server network, you will need to use a database type that supports cross-server setups. This is because cross-server setups require a single database to be shared between all servers so that HuskHomes can access the same data on each server.
 
 ## Configuring
+
 To change the database type, navigate to your [`config.yml`](Config-Files) file and modify the properties under `database`.
 
 <details>
@@ -41,9 +44,11 @@ database:
       keepalive: 30000
       timeout: 20000
 ```
+
 </details>
 
 ### Credentials (MariaDB, MySQL & PostgreSQL)
+
 You will need to specify the credentials (hostname, port, username, password and the database) if you are using MariaDB, MySQL or PostgreSQL. These credentials are used to connect to your database server.
 
 Additionally, you can modify the HikariCP connection pool properties if you know what you're doing. The default values should be fine for most users.

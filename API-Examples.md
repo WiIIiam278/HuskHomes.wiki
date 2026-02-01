@@ -1,17 +1,19 @@
 The HuskHomes API provides methods and classes for:
 
-* getting, creating and updating `Home`s and `Warp`s
-* getting information about `SavedUser` data
-* building and executing (timed) `Teleport`s, including cross-server teleports
-* provide custom `RandomTeleportEngine`s for extending the `/rtp` command's functionality.
+*   getting, creating and updating `Home`s and `Warp`s
+*   getting information about `SavedUser` data
+*   building and executing (timed) `Teleport`s, including cross-server teleports
+*   provide custom `RandomTeleportEngine`s for extending the `/rtp` command's functionality.
 
-In addition, [[API Events]] are available for handling when certain actions take place.
+In addition, \[\[API Events]] are available for handling when certain actions take place.
 
 This page will walk you through some of these. Note that this documentation is *incomplete*; if you'd like to help improve it, get in touch on our Discord.
 
 ## Project setup
+
 ### Creating a class to interface with the API
-- Unless your plugin completely relies on HuskHomes, you shouldn't put HuskHomes API calls into your main class, otherwise if HuskHomes is not installed you'll encounter `ClassNotFoundException`s
+
+*   Unless your plugin completely relies on HuskHomes, you shouldn't put HuskHomes API calls into your main class, otherwise if HuskHomes is not installed you'll encounter `ClassNotFoundException`s
 
 <details>
 <summary>Creating a hook class</summary>
@@ -25,10 +27,12 @@ public class HuskHomesAPIHook {
 
 }
 ```
+
 </details>
 
 ### Checking if HuskHomes is present and creating the hook
-- Check to make sure the HuskHomes plugin is present before instantiating the API hook class
+
+*   Check to make sure the HuskHomes plugin is present before instantiating the API hook class
 
 <details>
 <summary>Instantiating your hook</summary>
@@ -46,10 +50,12 @@ public class MyPlugin extends JavaPlugin {
     }
 }
 ```
+
 </details>
 
 ### Getting an instance of the API
-- You can now get the API instance by calling `HuskHomesAPI#getInstance()`
+
+*   You can now get the API instance by calling `HuskHomesAPI#getInstance()`
 
 <details>
 <summary>Getting an API instance</summary>
@@ -67,14 +73,17 @@ public class HuskHomesAPIHook {
 
 }
 ```
+
 </details>
 
 ### The CompletableFuture
-A number of methods from the HuskHomesAPI return asynchronously-executing [CompletableFutures](https://www.baeldung.com/java-completablefuture) to ensure the database queries they rely on do not block the main server thread. When a future has finished executing, you can accept the result through a `#thenAccept()`. 
+
+A number of methods from the HuskHomesAPI return asynchronously-executing [CompletableFutures](https://www.baeldung.com/java-completablefuture) to ensure the database queries they rely on do not block the main server thread. When a future has finished executing, you can accept the result through a `#thenAccept()`.
 
 > **Warning:** You should never call `#join()` on futures returned from the HuskHomesAPI as futures are processed on server asynchronous tasks, which could lead to thread deadlock and crash your server if you attempt to lock the main thread to process them.
 
 ## Getting a player
+
 You can get an OnlineUser object, which represents a player currently connected to a server, by calling `HuskHomesAPI#adaptUser`.
 
 Alternatively (if you're compiling against the common module) you could use `HuskHomesAPI#getOnlineUser(UUID)` to get an `Optional` online user by UUID; the optional will contain the user if they are present and online.
@@ -96,9 +105,11 @@ public class HuskHomesAPIHook {
 
 }
 ```
+
 </details>
 
 ## Getting a player's homes
+
 To get a list of a player's homes, you can call `#getUserHomes(user)` on the API instance. This method requires a `User` object, which can be constructed from a UUID and username, or adapted from an online player using `#adaptUser(player)`. The method returns a `CompletableFuture<List<Home>>`, which can be accepted with `#thenAccept()`.
 
 Note that all the documentation for `Home`s also applies to `Warps` (e.g. `HuskHomesAPI#getWarps` to get all the warps). Since warps are globally owned, these methods do not require an owning `User`.
@@ -138,9 +149,11 @@ public class HuskHomesAPIHook {
 
 }
 ```
+
 </details>
 
 ### Creating a home
+
 To create a home, you can call `#createHome(owner, name, position)` on the API instance. This method requires a user who owns the home, a valid name, and a Position.
 
 <details>
@@ -168,9 +181,11 @@ public class HuskHomesAPIHook {
     }
 }
 ```
+
 </details>
 
 ## Creating Teleports
+
 The API provides a method for getting a `TeleportBuilder`, which can be used to build a `Teleport` (with `#toTeleport`) or `TimedTeleport` (a teleport that requires the user to stand still for a period of time first). Teleports can be cross-server.
 
 <details>
@@ -204,9 +219,11 @@ public class HuskHomesAPIHook {
 
 }
 ```
+
 </details>
 
 ### Timed Teleports
+
 Timed teleports are teleports that require the user to stand still for a period of time before they are executed, so that players don't instantly teleport out of combat or dangerous situations. They can be created by calling `#toTimedTeleport()` on a `TeleportBuilder`. The time the player must stand still for is determined through the warmup time value set in the plugin config.
 
 <details>
@@ -236,4 +253,5 @@ public class HuskHomesAPIHook {
 
 }
 ```
+
 </details>

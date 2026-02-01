@@ -1,6 +1,7 @@
 HuskHomes provides a range of commands for you to use. This page will detail the permissions for each command to [let you manage access](managing-access) to the plugin's different features.
 
 ## Commands & Permissions Table
+
 > **Command Conflicts:** If you have multiple plugins providing similar commands, you may need to [create aliases](command-conflicts) to ensure HuskHomes' commands take priority.
 
 <table align="right" style="width: max-content">
@@ -335,19 +336,19 @@ This is a table of HuskHomes commands, how to use them, and their required permi
             <td align="center">❌</td>
         </tr>
         <tr>
-            <td><code>/rtp &lt;world&gt;</code></td>
+            <td><code>/rtp &lt;player&gt; &lt;world&gt;</code></td>
             <td>Teleport randomly in a specified world</td>
             <td><code>huskhomes.command.rtp.world</code></td>
             <td align="center">❌</td>
         </tr>
         <tr>
-            <td><code>/rtp &lt;world&gt; &lt;server&gt;</code></td>
+            <td><code>/rtp &lt;player&gt; &lt;world&gt; &lt;server&gt;</code></td>
             <td>Teleport randomly in a specified world on a specified server</td>
             <td><code>huskhomes.command.rtp.world</code></td>
             <td align="center">❌</td>
         </tr>
         <tr>
-            <td><code>/rtp &lt;server&gt;</code></td>
+            <td><code>/rtp &lt;player&gt; &lt;server&gt;</code></td>
             <td>Teleport randomly in the current world on a specified server</td>
             <td><code>huskhomes.command.rtp.world</code></td>
             <td align="center">❌</td>
@@ -445,11 +446,13 @@ This is a table of HuskHomes commands, how to use them, and their required permi
 </table>
 
 ### Notes
-&dagger; &mdash; If [Permission Restricted Warps](restricted-warps) are in use, the  `huskhomes.warp.<name>` permission node will also be required to be able to list, use, edit and delete (but not set) warps. The `huskhomes.warp.*` wildcard permission grants the ability to access all warps.
 
-&ddagger; &mdash; Requires `return_by_death` to be enabled in [`config.yml`](config-files).
+† — If [Permission Restricted Warps](restricted-warps) are in use, the  `huskhomes.warp.<name>` permission node will also be required to be able to list, use, edit and delete (but not set) warps. The `huskhomes.warp.*` wildcard permission grants the ability to access all warps.
+
+‡ — Requires `return_by_death` to be enabled in [`config.yml`](config-files).
 
 ### Command Aliases
+
 The following commands have aliases that can also be used for convenience:
 
 | Command      | Aliases                      |
@@ -477,22 +480,24 @@ disabled_commands: [ '/rtp' ]
 </details>
 
 ## Home limits
+
 You can modify the maximum number of homes, the allotment of free homes and the number of public homes a user can set through permission nodes.
 
-* `huskhomes.max_homes.<amount>` — Determines the max number of homes a user can set
-* `huskhomes.free_homes.<amount>` — Determines the allotment of homes the user can set for free, before they have to pay&dagger;
-* `huskhomes.max_public_homes.<amount>` — Determines the maximum number of homes a user can make public
+*   `huskhomes.max_homes.<amount>` — Determines the max number of homes a user can set
+*   `huskhomes.free_homes.<amount>` — Determines the allotment of homes the user can set for free, before they have to pay†
+*   `huskhomes.max_public_homes.<amount>` — Determines the maximum number of homes a user can make public
 
-&dagger;Only effective on servers that make use of the economy hook.
+†Only effective on servers that make use of the economy hook.
 
-If users have multiple permission nodes (i.e. from being in multiple permission groups), HuskHomes will accept the highest. If you prefer that the nodes _stack_, you can set the `stack_permission_limits` setting in the plugin config file to `true` (under `general`).
+If users have multiple permission nodes (i.e. from being in multiple permission groups), HuskHomes will accept the highest. If you prefer that the nodes *stack*, you can set the `stack_permission_limits` setting in the plugin config file to `true` (under `general`).
 
 Note that these permission-set values override the values set in the plugin config (`max_homes`, `max_public_homes` under `general` and `free_homes` under `economy`).
 
 ## Teleport warmup times
+
 You can change the teleport warmup time based on a permission node:
 
-* `huskhomes.teleport_warmup.<seconds>` — Determines how long this player has to wait before teleporting.
+*   `huskhomes.teleport_warmup.<seconds>` — Determines how long this player has to wait before teleporting.
 
 HuskHomes will always take the highest node value present for this, regardless of the `stack_permission_limits` value.
 
@@ -502,8 +507,8 @@ These permissions let you bypass teleportation warmup checks, cooldown, and econ
 
 | Description                                | Permission                         | Default |
 |--------------------------------------------|------------------------------------|:-------:|
-| Bypass timed teleportation warmups&dagger; | `huskhomes.bypass_teleport_warmup` | Not set |
+| Bypass timed teleportation warmups† | `huskhomes.bypass_teleport_warmup` | Not set |
 | Bypass [cooldown checks](cooldowns)        | `huskhomes.bypass_cooldowns`       | Not set |
 | Bypass [economy checks](economy-hook)      | `huskhomes.bypass_economy_checks`  | Not set |
 
-&dagger;This is not effective when the teleport warmup time is set to `<= 0` in the config file. This permission also bypasses the numerical teleport warmup time permission detailed above.
+†This is not effective when the teleport warmup time is set to `<= 0` in the config file. This permission also bypasses the numerical teleport warmup time permission detailed above.

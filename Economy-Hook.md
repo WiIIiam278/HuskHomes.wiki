@@ -1,12 +1,14 @@
 HuskHomes supports restricting certain actions behind an economic cost. Players must have enough money in their account to perform the action, otherwise the action will not be allowed. The cost of the action will be deducted from the player's account just before the action is performed.
 
 ## Setup
+
 <details>
 <summary>Spigot & Paper setup</summary>
 
 > **Applies to:** Spigot, Paper
 
 To enable the Economy Hook on a Spigot/Paper server, install both [Vault](https://www.spigotmc.org/resources/vault.34315/) and a compatible economy plugin. Then, set `enabled` to `true` under the `economy` section of [`config.yml`](config-files).
+
 </details>
 
 <details>
@@ -15,12 +17,15 @@ To enable the Economy Hook on a Spigot/Paper server, install both [Vault](https:
 > **Applies to:** Fabric
 
 To enable the Economy Hook on a Fabric server, the [Impactor Economy](https://modrinth.com/mod/impactor) mod must be installed to provide an API for plugins to perform economy operations. Then, set `enabled` to `true` under the `economy` section of [`config.yml`](config-files).
+
 </details>
 
 ### Bypassing economy checks
+
 Players with the `huskhomes.bypass_economy_checks` [permission node](commands) bypass economy checks and can perform economy actions without paying.
 
 ## Home slots
+
 With the economy hook enabled, players will need to pay for home slots beyond their initial "free" allotment.
 
 The price will be levied against the player when they attempt to set home and have no free slots left. A warning message will notify the player of this when they have set their last free home slot.
@@ -30,9 +35,11 @@ You can configure the number of 'free home slots' a user gets using the `free_ho
 You can also view and manually adjust a user's home slots in game with the `/huskhomes homeslots <username> [view|add|remove|set]` [command](commands) (permission node: `huskhomes.command.huskhomes.homeslots`).
 
 ## Economy actions
+
 You can set the economy cost for the following actions in the `costs` section of the `config.yml` file. Note that this section by default only has the `additional_home_slot`, `make_home_public` and `random_teleport` actions defined. Add the other actions to this section of the file and associate a price with them to enable them.
 
 ### Table of actions
+
 | Action                    | Description                                                 | Default Cost |
 |---------------------------|-------------------------------------------------------------|-------------:|
 | `ADDITIONAL_HOME_SLOT`    | When a user wants to buy another home slot                  |     `100.00` |
@@ -47,6 +54,7 @@ You can set the economy cost for the following actions in the `costs` section of
 | `ACCEPT_TELEPORT_REQUEST` | When a user accepts an incoming teleport request            |       `0.00` |
 
 ### Example config
+
 > **Warning:** You must specify a decimal monetary value in the config.yml. (i.e. `100.00` is valid, but `100` is not.)
 
 Economy costs are defined under `costs` in the `economy` section of [`config.yml`](config-files).
@@ -65,4 +73,5 @@ economy:
     MAKE_HOME_PUBLIC: 50.0
     RANDOM_TELEPORT: 25.0
 ```
+
 </details>

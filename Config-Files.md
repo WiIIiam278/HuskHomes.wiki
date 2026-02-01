@@ -1,13 +1,16 @@
 This page contains the configuration structure for HuskHomes.
 
 ## Configuration structure
+
 📁 `plugins/HuskHomes/` (Spigot) OR `config/huskhomes/` (Fabric)
-  - 📄 `config.yml`: General plugin configuration
-  - 📄 `server.yml`: (Cross-server setups only) Server ID configuration
-  - 📄 `spawn.yml`: Local saved server spawn position. Use /setspawn to generate this file
-  - 📄 `messages-xx-xx.yml`: Plugin locales, formatted in MineDown (see [[Translations]])
+
+*   📄 `config.yml`: General plugin configuration
+*   📄 `server.yml`: (Cross-server setups only) Server ID configuration
+*   📄 `spawn.yml`: Local saved server spawn position. Use /setspawn to generate this file
+*   📄 `messages-xx-xx.yml`: Plugin locales, formatted in MineDown (see \[\[Translations]])
 
 ## Example files
+
 <details>
 <summary>config.yml</summary>
 
@@ -201,12 +204,14 @@ map_hook:
 # List of commands to disable (e.g. ['/home', '/warp'] to disable /home and /warp)
 disabled_commands: []
 ```
+
 </details>
 
 <details>
 <summary>spawn.yml</summary>
 
 You should generate this file in-game with the `/setspawn` command.
+
 ```yaml
 # ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 # ┃ Server /spawn location cache ┃
@@ -221,12 +226,14 @@ pitch: 0.0
 world_name: world
 world_uuid: 00000000-0000-0000-0000-000000000000
 ```
+
 </details>
 
 <details>
 <summary>server.yml</summary>
 
 This file is only present if your server uses cross-server mode to run HuskHomes on a proxy network.
+
 ```yaml
 # ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 # ┃     HuskHomes - Server ID    ┃
