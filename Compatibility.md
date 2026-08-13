@@ -2,11 +2,6 @@ This plugin does not support the following software-Minecraft version combinatio
 
 ## Incompatibility table
 
-| Minecraft Versions | Server Software                           | Notes                                  |
-|--------------------|-------------------------------------------|----------------------------------------|
-| 1.19.4             | Only: `Purpur, Pufferfish`†        | Older Paper builds also not supported. |
-| 1.19.3             | Only: `Paper, Purpur, Pufferfish`† | Upgrade to 1.19.4 or use Spigot        |
-| 1.16.5             | *All*                                     | Use HuskHomes 4.5.5                    |
-| below 1.16.5       | *All*                                     | Upgrade to 1.16.5                      |
-
-†Further downstream forks of this server software are also affected.
+| Minecraft Versions | Server Software | Notes             |
+|--------------------|-----------------|-------------------|
+| 1.20 and below     | *All*           | Upgrade to 1.20.1 |
